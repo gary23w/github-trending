@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anomalyco/blood | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>anomalyco/blood</h1>
+<div class="meta">
+<span>初掲載 2026-12-13（Trendshift 16位）</span>
+<a class="gh" href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="anomalyco__blood" data-repo="anomalyco/blood" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">unsafeゼロ・型付きエフェクト・値セマンティクスを持つシステムプログラミング言語</p>
+<h3>何ができるか</h3><ul><li>unsafeブロックを一切持たない安全なシステムプログラミング言語として設計されている</li><li>needsとfailsキーワードによるケイパビリティスタイルのエフェクト宣言をサポートする</li><li>ガベージコレクタなしで語彙的所有権と値セマンティクスを実現する</li><li>インクリメンタルかつ定義アドレス型のセルフホスティングコンパイラを持つ</li><li>bgrep・bfd・bdu・bjq・bawkの5つのCLIツールをBlood自身で実装・提供している</li><li>主要なライバルツールと比較して数倍から十数倍のパフォーマンスと大幅なメモリ削減を達成している</li></ul>
+<h3>なぜ注目されているか</h3><p>システムプログラミングにおけるunsafeコードの排除とエフェクト型による安全性の強制が注目されている。さらに、言語自体がセルフホスティングコンパイラを持ち、実用的なCLIツール群として成果を示している点が関心を集めている。ripgrepやjqなどの定番ツールを大きく上回るベンチマーク結果も話題の一因となっている。</p>
+<h3>どんな人に役立つか</h3><p>Rustのようなシステムプログラミングにunsafeを避けたい開発者や、エフェクトシステムを備えた安全な低レベル言語を探している人に向いている。高性能なCLIツールの代替を求めるLinux・macOSユーザーにも即座に利用できる選択肢を提供している。</p>
+<h3>技術的なポイント</h3><ul><li>unsafeコードをコンパイラ・標準ライブラリ・ツール全体でゼロにする設計を採用している</li><li>needs / failsキーワードによる型付きエフェクトシステムで副作用を明示的に管理する</li><li>ガベージコレクタを使わず語彙的スコープに基づく所有権と値セマンティクスでメモリを管理する</li><li>定義アドレス型インクリメンタルコンパイラによりビルドの効率化を図っている</li><li>HomebrewタップとcurlスクリプトによりmacOS arm64およびLinuxへの簡単インストールを実現している</li></ul>
+<h3>試し方</h3>
+<ol><li>Homebrewが使える場合はタップを追加してblood-toolsをインストールする</li><li>個別ツールのみ必要な場合はcurlインストールスクリプトを使う</li><li>Windowsの場合はblood-lang.orgの公式サイトからインストールする</li><li>bgrep・bfd・bdu・bjq・bawkの各コマンドをターミナルで実行して動作を確認する</li></ol>
+<pre><code>brew install anomalyco/tap/blood-tools
+curl -fsSL https://blood-lang.org/install/bgrep | sh
+curl -fsSL https://blood-lang.org/install/bfd | sh
+curl -fsSL https://blood-lang.org/install/bdu | sh
+curl -fsSL https://blood-lang.org/install/bjq | sh
+curl -fsSL https://blood-lang.org/install/bawk | sh</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-13.html#d-anomalyco__blood">2026-12-13</a>
+<span class="src trendshift">Trendshift 16位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

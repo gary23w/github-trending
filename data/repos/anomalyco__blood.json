@@ -1,0 +1,39 @@
+{
+  "repo": "anomalyco/blood",
+  "language": "",
+  "readme": true,
+  "oneLiner": "unsafeゼロ・型付きエフェクト・値セマンティクスを持つシステムプログラミング言語",
+  "features": [
+    "unsafeブロックを一切持たない安全なシステムプログラミング言語として設計されている",
+    "needsとfailsキーワードによるケイパビリティスタイルのエフェクト宣言をサポートする",
+    "ガベージコレクタなしで語彙的所有権と値セマンティクスを実現する",
+    "インクリメンタルかつ定義アドレス型のセルフホスティングコンパイラを持つ",
+    "bgrep・bfd・bdu・bjq・bawkの5つのCLIツールをBlood自身で実装・提供している",
+    "主要なライバルツールと比較して数倍から十数倍のパフォーマンスと大幅なメモリ削減を達成している"
+  ],
+  "why": "システムプログラミングにおけるunsafeコードの排除とエフェクト型による安全性の強制が注目されている。さらに、言語自体がセルフホスティングコンパイラを持ち、実用的なCLIツール群として成果を示している点が関心を集めている。ripgrepやjqなどの定番ツールを大きく上回るベンチマーク結果も話題の一因となっている。",
+  "whoFor": "Rustのようなシステムプログラミングにunsafeを避けたい開発者や、エフェクトシステムを備えた安全な低レベル言語を探している人に向いている。高性能なCLIツールの代替を求めるLinux・macOSユーザーにも即座に利用できる選択肢を提供している。",
+  "tech": [
+    "unsafeコードをコンパイラ・標準ライブラリ・ツール全体でゼロにする設計を採用している",
+    "needs / failsキーワードによる型付きエフェクトシステムで副作用を明示的に管理する",
+    "ガベージコレクタを使わず語彙的スコープに基づく所有権と値セマンティクスでメモリを管理する",
+    "定義アドレス型インクリメンタルコンパイラによりビルドの効率化を図っている",
+    "HomebrewタップとcurlスクリプトによりmacOS arm64およびLinuxへの簡単インストールを実現している"
+  ],
+  "tryIt": {
+    "steps": [
+      "Homebrewが使える場合はタップを追加してblood-toolsをインストールする",
+      "個別ツールのみ必要な場合はcurlインストールスクリプトを使う",
+      "Windowsの場合はblood-lang.orgの公式サイトからインストールする",
+      "bgrep・bfd・bdu・bjq・bawkの各コマンドをターミナルで実行して動作を確認する"
+    ],
+    "commands": [
+      "brew install anomalyco/tap/blood-tools",
+      "curl -fsSL https://blood-lang.org/install/bgrep | sh",
+      "curl -fsSL https://blood-lang.org/install/bfd | sh",
+      "curl -fsSL https://blood-lang.org/install/bdu | sh",
+      "curl -fsSL https://blood-lang.org/install/bjq | sh",
+      "curl -fsSL https://blood-lang.org/install/bawk | sh"
+    ]
+  }
+}

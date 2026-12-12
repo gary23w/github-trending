@@ -1,0 +1,38 @@
+{
+  "repo": "dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025",
+  "language": "",
+  "readme": true,
+  "oneLiner": "EOL Windows Server 2008〜2012向けNemesIIS（CVE-2026-142748）緊急緩和パッチ",
+  "features": [
+    "ASP.NET HttpModule として動作し、攻撃パターンを含むリクエストを HTTP 400 で遮断する",
+    "サーバソフトウェアを露出するレスポンスヘッダを自動的に除去する",
+    "CLR 2.0 / CLR 4 および 32/64 ビット両アプリケーションプール、統合・クラシックパイプラインに対応する",
+    "Install.cmd / Uninstall.cmd の単一コマンドで導入・除去が完結し、設定変更前に自動バックアップを作成する",
+    "ScanIndicators.cmd により IIS ログと ASP.NET コンパイル記録から侵害の痕跡を検索できる"
+  ],
+  "why": "CVE-2026-142748（NemesIIS）は CVSS 9.8 の深刻な RCE 脆弱性であり、Microsoft の公式修正は Windows Server 2016 以降のみ対象とされている。サポートが終了した Windows Server 2008〜2012 R2 を引き続き稼働させている環境向けに緊急緩和手段を提供するため注目されている。",
+  "whoFor": "サポート終了済みの Windows Server 2008〜2012 R2 上で IIS / ASP.NET を運用しており、公式パッチを受け取れない企業・組織の管理者に役立つ。即時移行が困難なレガシー環境で脆弱性リスクを暫定的に低減したいシステム管理者や、インシデント対応を行うセキュリティエンジニアに適している。",
+  "tech": [
+    "サーバ上に標準搭載されている .NET Framework C# コンパイラ（csc.exe）を用いてその場でソースをコンパイルし、追加ツール不要で展開する",
+    "ASP.NET の IHttpModule インターフェースを利用してリクエスト処理パイプラインの前段に検査ロジックを挿入する",
+    "IIS 要求フィルタリングやレスポンスヘッダ抑制など、各オプションの強化策が独立して適用可能な設計になっている",
+    "Windows および .NET のシステムファイルを一切変更せず、IIS 設定ファイルへの変更のみで動作するため低侵襲な実装となっている"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをダウンロードし、管理者権限でコマンドプロンプトを開いて展開先ディレクトリに移動する",
+      "Install.cmd を実行してモジュールをインストールする",
+      "iisreset コマンドで IIS を再起動する",
+      "CheckInstall.cmd を実行してインストールが正常に完了しているか確認する",
+      "侵害痕跡を調査する場合は ScanIndicators.cmd を実行する",
+      "削除する場合は Uninstall.cmd を実行する"
+    ],
+    "commands": [
+      "Install.cmd",
+      "iisreset",
+      "CheckInstall.cmd",
+      "Uninstall.cmd",
+      "ScanIndicators.cmd"
+    ]
+  }
+}

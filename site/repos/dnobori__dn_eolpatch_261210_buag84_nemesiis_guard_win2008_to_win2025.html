@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025 | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧪</div><div>
+<h1>dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025</h1>
+<div class="meta">
+<span>初掲載 2026-12-13（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="dnobori__dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025" data-repo="dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">EOL Windows Server 2008〜2012向けNemesIIS（CVE-2026-142748）緊急緩和パッチ</p>
+<h3>何ができるか</h3><ul><li>ASP.NET HttpModule として動作し、攻撃パターンを含むリクエストを HTTP 400 で遮断する</li><li>サーバソフトウェアを露出するレスポンスヘッダを自動的に除去する</li><li>CLR 2.0 / CLR 4 および 32/64 ビット両アプリケーションプール、統合・クラシックパイプラインに対応する</li><li>Install.cmd / Uninstall.cmd の単一コマンドで導入・除去が完結し、設定変更前に自動バックアップを作成する</li><li>ScanIndicators.cmd により IIS ログと ASP.NET コンパイル記録から侵害の痕跡を検索できる</li></ul>
+<h3>なぜ注目されているか</h3><p>CVE-2026-142748（NemesIIS）は CVSS 9.8 の深刻な RCE 脆弱性であり、Microsoft の公式修正は Windows Server 2016 以降のみ対象とされている。サポートが終了した Windows Server 2008〜2012 R2 を引き続き稼働させている環境向けに緊急緩和手段を提供するため注目されている。</p>
+<h3>どんな人に役立つか</h3><p>サポート終了済みの Windows Server 2008〜2012 R2 上で IIS / ASP.NET を運用しており、公式パッチを受け取れない企業・組織の管理者に役立つ。即時移行が困難なレガシー環境で脆弱性リスクを暫定的に低減したいシステム管理者や、インシデント対応を行うセキュリティエンジニアに適している。</p>
+<h3>技術的なポイント</h3><ul><li>サーバ上に標準搭載されている .NET Framework C# コンパイラ（csc.exe）を用いてその場でソースをコンパイルし、追加ツール不要で展開する</li><li>ASP.NET の IHttpModule インターフェースを利用してリクエスト処理パイプラインの前段に検査ロジックを挿入する</li><li>IIS 要求フィルタリングやレスポンスヘッダ抑制など、各オプションの強化策が独立して適用可能な設計になっている</li><li>Windows および .NET のシステムファイルを一切変更せず、IIS 設定ファイルへの変更のみで動作するため低侵襲な実装となっている</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをダウンロードし、管理者権限でコマンドプロンプトを開いて展開先ディレクトリに移動する</li><li>Install.cmd を実行してモジュールをインストールする</li><li>iisreset コマンドで IIS を再起動する</li><li>CheckInstall.cmd を実行してインストールが正常に完了しているか確認する</li><li>侵害痕跡を調査する場合は ScanIndicators.cmd を実行する</li><li>削除する場合は Uninstall.cmd を実行する</li></ol>
+<pre><code>Install.cmd
+iisreset
+CheckInstall.cmd
+Uninstall.cmd
+ScanIndicators.cmd</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-13.html#h-dnobori__dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025">2026-12-13 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>4 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

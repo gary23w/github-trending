@@ -1,0 +1,38 @@
+{
+  "repo": "51bodila/awesome-chatgpt-trading",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "ChatGPTとCodexを活用したクオンツトレード学習・AIトレードエージェント実行ツールキット",
+  "features": [
+    "7段階の学習マップと30日プランで、ゼロからクオンツトレードを体系的に学べる",
+    "論文ベースの44種類の戦略と、ルック先バイアスなし・実コスト込みの13本のPythonバックテストを実行できる",
+    "ChatGPT・Codex向けのプロンプト、ワークフロー、MCPサーバー、スキル、エージェントが一式揃っている",
+    "GPT-6.3 AstraとオープンソースリポジトリをGPT-6.3 Astraで束ねたAIトレーディングデスクで、ペーパートレードの売買シグナルを自動生成できる",
+    "ケリー基準やドローダウン管理などのリスク管理手法と、オンチェーン・暗号資産クオンツの知識も網羅している"
+  ],
+  "why": "ChatGPTやCodexをクオンツトレードの学習・実装に活用する具体的な方法を、無料かつオープンソースで提供している点が注目されている。AIエージェントによるペーパートレードまで一気通貫で試せる構成が、個人トレーダーや学習者にとって敷居を大きく下げている。",
+  "whoFor": "クオンツトレードを基礎から学びたい初学者や、ChatGPT・Codexを使って戦略開発を効率化したいプログラマーに適している。AIトレーディングエージェントをペーパー環境で動かしてみたいエンジニアにも役立つ。",
+  "tech": [
+    "Python製バックテストはルック先バイアスなし・実コスト込み・ホールドアウト検証の構成で実装されている",
+    "OpenAI Codexのスキル機能（learn・backtest・deskなど）をカスタムコマンドとして統合している",
+    "GPT-6.3 AstraをVibe-Trading・TradingAgents・ai-hedge-fundの3つのOSSリポジトリ上に重ねて動作させるデスク構成を採用している",
+    "Alpacaブローカーへの接続によりペーパーオーダー発注まで自動化し、ライブ取引はデフォルト無効に設定されている",
+    "MCP（Model Context Protocol）サーバーやブローカー接続ディレクトリを活用してエージェント連携を実現している"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンしてCodexを起動する",
+      "deskディレクトリに移動してインストールスクリプトを実行する",
+      "銘柄コードを指定して--dry-runオプション付きでAIトレーディングエージェントを試す",
+      "OPENAI_API_KEYを設定するか、codex loginとopenai-tradingagents vibe-loginで認証する"
+    ],
+    "commands": [
+      "git clone https://github.com/51bodila/awesome-chatgpt-trading.git",
+      "cd awesome-chatgpt-trading",
+      "codex",
+      "cd desk",
+      "./install.sh",
+      ".venv/bin/openai-tradingagents AAPL --dry-run"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "repo": "ACE-Music/ACE-Music-V1-Flash",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "テキストから楽曲全体をローカルで高速ストリーミング生成するオープンソース音楽AIモデル",
+  "features": [
+    "テキスト説明からボーカルありまたはインストゥルメンタルの楽曲を最大10分・48kHz ステレオで生成できる",
+    "ストリーミング再生に対応しており、RTX 5090では4.4秒、M5 Maxでは10.7秒で最初の音声が届く",
+    "Apple Silicon・NVIDIA・AMD・Vulkan・CPUなど幅広いハードウェア（8GB GPUのラップトップ含む）に対応している",
+    "ABCノテーションでメロディーとコードを記述し、ユーザーの編集や既存曲のカバーにも対応する",
+    "デスクトップアプリ・CLI・HTTP API・エージェントスキルなど多彩なインターフェースを提供する"
+  ],
+  "why": "オープンウェイトモデルの中でWildSongBenchにて最高スコア83.28を記録しており、商用モデルに匹敵する品質を持つ。ローカル動作ながらリアルタイムより速く生成でき、8GBのGPUでも動く軽量さが注目を集めている。ストリーミング生成により最初の音声がわずか数秒で届く体験も差別化要因となっている。",
+  "whoFor": "ローカルで音楽AIを試したい開発者やクリエイターに最適。HTTP APIを介してアプリに組み込みたいエンジニアや、プライバシーを重視してクラウドを使わずに音楽生成したいユーザーにも役立つ。",
+  "tech": [
+    "Qwen3.5 2BをベースにしたLoopedトランスフォーマーで、中間8層を1〜3回繰り返して音質と速度のトレードオフを調整する",
+    "DSpark草稿モデルによる投機的デコーディングでトークン生成を高速化している",
+    "2BのDiTと畳み込みデコーダーがトークンを30.72秒ウィンドウ単位でオーディオに変換し、ウィンドウ間をオーバーラップさせてストリーミングを実現する",
+    "MLX（Apple Silicon）・PyTorch/vLLM・C++の複数バックエンドをサポートしている"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubリリースページからデスクトップアプリのインストーラー（.dmg/.exe/.deb など）をダウンロードしてインストールする",
+      "macOS・Linuxの場合はターミナルでインストールスクリプトを実行し、Windowsの場合はPowerShellでインストールする",
+      "初回起動時にGPUに合わせた設定が選択されモデルがダウンロードされる",
+      "acemusic run --example 009 -o duet.flac を実行してサンプル楽曲を生成し動作確認する"
+    ],
+    "commands": [
+      "curl -fsSL https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/HEAD/install.sh | sh",
+      "irm https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/HEAD/install.ps1 | iex",
+      "acemusic run --example 009 -o duet.flac",
+      "acemusic run \"description\" --lyrics-file lyrics.txt -o song.flac"
+    ]
+  }
+}
