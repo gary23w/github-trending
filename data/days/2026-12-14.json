@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-14",
+  "collectedAt": "2026-12-14T07:09:33+09:00",
+  "entries": [
+    {
+      "repo": "heygen-com/hyperframes",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "rokartur/rscode",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "Visual Studio Code, rebuilt in Rust",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "language": "HLSL",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gelenmedya/rustyfiles",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "LewisOrton/tailremote",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "0.5 MB native remote desktop host for macOS & Windows over Tailscale, LAN, or WireGuard. View in any browser, no client app.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "petergpt/cpp-3d-styles",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Explore 630 animation styles, find a look and adapt the working C++ to a new scene.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "openai/math",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "",
+      "language": "Lean",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "msitarzewski/agency-agents",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "tiann/iDroid",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "VUILabsAI/Luna-Translator",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Open-source real-time speech-to-speech translator & live translate app (Web, iOS, macOS, Android) with live bilingual captions & translated audio. Self-host via Docker (BYOK OpenAI Realtime, Gemini Live or Luna API).",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mikutyan4/P-Accept",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "weekly": {
+    "label": "Star History 週間（Dec 5, 2026 – Dec 11, 2026）",
+    "entries": [
+      {
+        "repo": "stablyai/orca",
+        "source": "starhistory",
+        "sourceRank": 1,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+19,681（週）"
+      },
+      {
+        "repo": "niko1221/strata",
+        "source": "starhistory",
+        "sourceRank": 2,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+9,776（週）"
+      },
+      {
+        "repo": "rindig/icm-architect",
+        "source": "starhistory",
+        "sourceRank": 3,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+8,276（週）"
+      },
+      {
+        "repo": "magnitudedev/magnitude",
+        "source": "starhistory",
+        "sourceRank": 4,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+8,092（週）"
+      },
+      {
+        "repo": "pingdotgg/t3code",
+        "source": "starhistory",
+        "sourceRank": 5,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,897（週）"
+      },
+      {
+        "repo": "morluto/rea",
+        "source": "starhistory",
+        "sourceRank": 6,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,481（週）"
+      },
+      {
+        "repo": "hindsightai/hindsight",
+        "source": "starhistory",
+        "sourceRank": 7,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+6,223（週）"
+      },
+      {
+        "repo": "twobirdsfly/hentai-park",
+        "source": "starhistory",
+        "sourceRank": 8,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+6,206（週）"
+      },
+      {
+        "repo": "baarai/artex",
+        "source": "starhistory",
+        "sourceRank": 9,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+6,021（週）"
+      },
+      {
+        "repo": "voltagent/awesome-design-md",
+        "source": "starhistory",
+        "sourceRank": 10,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+5,683（週）"
+      },
+      {
+        "repo": "mattpocock/skills",
+        "source": "starhistory",
+        "sourceRank": 11,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+5,631（週）"
+      },
+      {
+        "repo": "thesysdev/openui",
+        "source": "starhistory",
+        "sourceRank": 12,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+5,431（週）"
+      },
+      {
+        "repo": "affaan-m/ecc",
+        "source": "starhistory",
+        "sourceRank": 13,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+5,066（週）"
+      },
+      {
+        "repo": "tt-a1i/archify",
+        "source": "starhistory",
+        "sourceRank": 14,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,855（週）"
+      },
+      {
+        "repo": "dietrichgebert/ponytail",
+        "source": "starhistory",
+        "sourceRank": 15,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,852（週）"
+      },
+      {
+        "repo": "xerj-org/xerj",
+        "source": "starhistory",
+        "sourceRank": 16,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,347（週）"
+      },
+      {
+        "repo": "lukasz-madon/awesome-remote-job",
+        "source": "starhistory",
+        "sourceRank": 17,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,200（週）"
+      },
+      {
+        "repo": "langbot-app/langbot",
+        "source": "starhistory",
+        "sourceRank": 18,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+3,995（週）"
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "source": "starhistory",
+        "sourceRank": 19,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+3,985（週）"
+      },
+      {
+        "repo": "obra/superpowers",
+        "source": "starhistory",
+        "sourceRank": 20,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+3,859（週）"
+      }
+    ]
+  },
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "google/mecari",
+        "source": "hatena",
+        "desc": "Japanese pronunciation and pitch-accent predictor",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 53,
+        "sourceRank": 1
+      },
+      {
+        "repo": "nyosegawa/irodori-cpu",
+        "source": "hatena",
+        "desc": "CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 32,
+        "sourceRank": 2
+      },
+      {
+        "repo": "msonrm/elf-monitor",
+        "source": "hatena",
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      }
+    ]
+  }
+}

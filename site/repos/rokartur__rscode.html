@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rokartur/rscode | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>rokartur/rscode</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-14（Trendshift 2位）</span>
+<a class="gh" href="https://github.com/rokartur/rscode" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="rokartur__rscode" data-repo="rokartur/rscode" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Visual Studio CodeをRustで書き直したネイティブアプリ。起動6倍速・メモリ1/5以下を実現。</p>
+<h3>何ができるか</h3><ul><li>VS Code 1.150.0 相当のワークベンチ・エディタ・サービスをRustで実装している。</li><li>既存のVS Code拡張機能はそのままBun上のExtension Hostで動作し、拡張の書き直しは不要。</li><li>21,627ファイルのプロジェクトを1.9秒で開き、VS Codeの12.6秒と比較して約6倍高速。</li><li>ピーク時メモリ使用量は199MiBで、VS Codeの1153MiBに対して約1/5に抑えられている。</li><li>macOS・Linux・WindowsむけビルドをGitHubリリースから入手できる。</li><li>13言語のUIローカライズを実装しており、日本語を含む1534件の文字列が翻訳済み。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Electronベースの重さが長年VS Codeの課題とされてきたため、Rustによる根本的な書き直しは多くの開発者の関心を集めた。AIエージェントが約1,997セッション・$10,434相当の費用で自動生成したという開発手法も話題を呼んでいる。</p>
+<h3>どんな人に役立つか</h3><p>VS Codeの機能を使いつつ、起動速度やメモリ消費を大幅に改善したい開発者に向いている。特にスペックが低めなマシンや、多数のファイルを扱うプロジェクトで恩恵が大きい。</p>
+<h3>技術的なポイント</h3><ul><li>GPUI（Zedが開発したRust製UIフレームワーク）を使ってネイティブのUIを描画している。</li><li>拡張機能ホストにはNode.jsの代替ランタイムであるBunを採用し、既存のVS Code拡張をそのまま実行できる。</li><li>ビルドにはRust・Bun・Node.js 24・Zig 0.17が必要で、VS Code本体のソースコードを改変せず参照する構成をとっている。</li><li>633項目のうち442項目がVS Code上流と1対1で対応し、AIテレメトリや一部リモート機能は意図的に除外されている。</li></ul>
+<h3>試し方</h3>
+<ol><li>Rust・Bun・Node.js 24・Zig 0.17をインストールする。</li><li>VS Code 1.150.0のソースコードをタグ1.150.0でチェックアウトする。</li><li>このリポジトリをクローンし、ビルドスクリプトを実行する。</li><li>またはGitHubリリースページからプラットフォーム向けのバイナリをダウンロードする。</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-14.html#d-rokartur__rscode">2026-12-14</a>
+<span class="src trendshift">Trendshift 2位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

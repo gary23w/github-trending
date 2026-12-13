@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LewisOrton/tailremote | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">⌨️</div><div>
+<h1>LewisOrton/tailremote</h1>
+<div class="meta"><span>C++</span>
+<span>初掲載 2026-12-14（Trendshift 11位）</span>
+<a class="gh" href="https://github.com/LewisOrton/tailremote" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="lewisorton__tailremote" data-repo="LewisOrton/tailremote" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">0.5MBの軽量リモートデスクトップホスト。ブラウザだけで接続でき、Tailscale・LAN・WireGuardに対応。</p>
+<h3>何ができるか</h3><ul><li>macOS・Windows・Omarchy（Arch Linux + Hyprland）向けのリモートデスクトップホストをインストールできる。</li><li>専用クライアントアプリ不要で、任意のブラウザからリモート画面を表示・操作できる。</li><li>ハードウェアエンコード（HEVC/H.264）に対応し、最大120fpsの高フレームレート配信が可能。</li><li>仮想ディスプレイ・ロック画面のリモート解除・ファイル転送・タッチ操作をサポートしている。</li><li>AIエージェント向けのCLIツール（tailremote）とSKILL.mdを提供している。</li><li>インストーラーサイズはmacOS・Windowsともに約0.5MBと非常に小さい。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> ElectronやQtを使わず独自のC11製WebRTCエンジン（TailRTC）で実装したことで、既存のリモートデスクトップツールより大幅に軽量化されている点が注目されている。ブラウザだけで接続できる手軽さと、AIエージェント向けCLIを備える点も差別化要因とみられる。</p>
+<h3>どんな人に役立つか</h3><p>Tailscale・LAN・WireGuard環境でリモートデスクトップを手軽に使いたい開発者や個人ユーザーに向いている。クライアントアプリのインストールが難しい場面や、AIエージェントからリモートPCを操作したい用途にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>独自のC11製WebRTCエンジン（TailRTC）を実装しており、Googleのlibwebrtcへの依存を排除している。WebRTCとはブラウザ間でビデオ・音声・データをリアルタイム通信するための標準規格。</li><li>Electron・Qt・FFmpegを使わず、macOS・WindowsのネイティブOSのAPIを直接呼び出してスクリーン取得・エンコードを行っている。</li><li>WebRTCによるP2P（ピアツーピア）配信を採用しており、ベンダーのクラウドを経由せずに直接接続できる。</li><li>接続にはTailscaleのHTTPS証明書またはLAN/VPNモードを使い、ポートtcp:7443とUDP（WebRTCメディア用）を開放する必要がある。</li></ul>
+<h3>試し方</h3>
+<ol><li>GitHubリリースページからプラットフォーム向けのホストアプリをダウンロードしてインストールする。</li><li>TailscaleのHTTPS証明書を有効化するか、LAN/VPNモードに切り替える。</li><li>ファイアウォールでtcp:7443とWebRTCメディア用UDPを許可する。</li><li>ホストが表示するURLをブラウザで開くか、QRコードをスキャンして接続する。</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-14.html#d-lewisorton__tailremote">2026-12-14</a>
+<span class="src trendshift">Trendshift 11位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

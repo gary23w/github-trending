@@ -1,0 +1,29 @@
+{
+  "repo": "msonrm/elf-monitor",
+  "language": "",
+  "readme": true,
+  "oneLiner": "WebUSBとWebCodecsでElfcastミニUSBモニターに映像を表示するWebアプリ",
+  "features": [
+    "USB接続した小型モニター（Elfcast、USB ID: 05ac:12ad）にブラウザからテストパターン・カメラ映像・動画ファイル・静止画を表示できる",
+    "デスクトップとChromebookではChrome上で画面共有もできる",
+    "Androidアプリ版では時計（デジタル・アナログ）、画像、3分タイマー、ポモドーロタイマーを表示でき、音量ボタンで画面を切り替えられる",
+    "モニターの電源ON時にAndroidアプリが自動起動する",
+    "静止画は単一のH.264キーフレームとして送ることで次のフレームが来るまで表示を維持できる"
+  ],
+  "why": "推測: 市販されているUSB接続の小型サブモニターをWebブラウザだけで制御できる点が珍しく、特殊なドライバ不要でWebUSBとWebCodecsという標準APIだけで動く実験的アプローチが注目されている。推測: quicktime_video_hackプロジェクトのパケット形式を流用した独自プロトコル解析が技術的な話題になっている。",
+  "whoFor": "Elfcastミニモニターを持っていてChromeブラウザから手軽に活用したい人に向いている。WebUSBやWebCodecsなどブラウザのハードウェアアクセスAPIを学びたいWeb開発者にも参考になる。",
+  "tech": [
+    "WebUSB APIを使ってブラウザからUSBバルク転送でモニターにデータを送る（WebUSBはブラウザからUSBデバイスを直接操作するWeb標準API）",
+    "WebCodecs APIのVideoEncoderで240×296のキャンバス内容をH.264にリアルタイムエンコードする（WebCodecsはブラウザ内でビデオコーデックを低レベルに操作するAPI）",
+    "パケット形式はオープンソースのquicktime_video_hackプロジェクトから借用しており、輻輳時にはデルタフレームをドロップしてキーフレームで再同期する仕組みになっている",
+    "フロントエンドは`index.html`と`elfproto.js`（パケット処理）、Androidアプリは`android/`ディレクトリに分かれたシンプルな構成"
+  ],
+  "tryIt": {
+    "steps": [
+      "ElfcastモニターをUSB-Cで接続する",
+      "Chrome（Android・ChromeOS・PC）でindex.htmlを開く",
+      "モニターを選択して映像ソース（カメラ・動画・テストパターンなど）を選び再生を開始する"
+    ],
+    "commands": []
+  }
+}

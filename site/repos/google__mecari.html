@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>google/mecari | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>google/mecari</h1>
+<div class="meta"><span>C++</span>
+<span>初掲載 2026-12-14（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/google/mecari" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="google__mecari" data-repo="google/mecari" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">日本語テキストの読み仮名・ピッチアクセントをC++20で予測するライブラリ</p>
+<h3>何ができるか</h3><ul><li>日本語テキストのラティス（単語候補の格子状グラフ）上で単語分割と読み仮名予測を同時に行える</li><li>ピッチアクセント（音の高低パターン）の句境界とアクセント核の位置を予測できる</li><li>数字・日付・時刻・金額・助数詞などの半記号的表現を日本語音読み形式に変換できる</li><li>ラテン文字などの外国語スクリプトを仮名に変換できる</li><li>CPUのみで動作し、スレッドセーフかつモデルのメモリマップ（ファイルを直接メモリ上に読み込む高速化技術）に対応している</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Google製の高品質な日本語音声合成（TTS）やふりがな付与に使える実用ライブラリとして、音声・NLP（自然言語処理）コミュニティから注目されている。MeCabに代わるモダンなC++20実装がApache 2ライセンスでオープンソース公開された点が評価されていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>日本語テキスト音声合成（TTS）システムを開発するエンジニアや、テキストにふりがな・アクセント情報を付与したいNLPエンジニアに役立つ。点字変換（Tenji）プロジェクトのような支援技術の開発にも活用できる。</p>
+<h3>技術的なポイント</h3><ul><li>構造化パーセプトロン（Structured Perceptron、系列ラベリング向けの機械学習モデル）とビタービ探索でラティス上の最良パスを求める</li><li>オンライン学習アルゴリズム（AROW + FOBOS）を採用しており、公開済みモデルを独自データで追加学習（ファインチューニング）できる</li><li>モデルは8ビット量子化と重みプルーニング（絶対値の小さい重みを25%削除）で軽量化されており、精度への影響はほぼない</li><li>BazelビルドシステムとC++20対応のClangツールチェーンが必要で、Subako NLPライブラリに依存している</li><li>WebAssembly（ブラウザ上でC++コードをネイティブに近い速度で実行する技術）を使ったインタラクティブデモがWebで公開されている</li></ul>
+<h3>試し方</h3>
+<ol><li>BazelビルドシステムとC++20対応のClangをインストールする</li><li>リポジトリをクローンする</li><li>Bazelでビルドとテストを実行する</li><li>またはブラウザデモ（https://google.github.io/mecari/）をそのまま試す</li></ol>
+<pre><code>bazel test //...</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-14.html#h-google__mecari">2026-12-14 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>53 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
