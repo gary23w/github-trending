@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xoshbin/asyar | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>Xoshbin/asyar</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-15（はてなブックマーク 2位）</span>
+<a class="gh" href="https://github.com/Xoshbin/asyar" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="xoshbin__asyar" data-repo="Xoshbin/asyar" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">TauriとRustで作ったRaycast代替のクロスプラットフォームアプリランチャー</p>
+<h3>何ができるか</h3><ul><li>アプリ起動・ファイル検索・クリップボード履歴・スニペット・電卓・ウィンドウ管理（17レイアウトプリセット）など多機能を一つのランチャーで提供</li><li>AIエージェント機能を内蔵し、OpenAIやローカルモデルなど複数プロバイダーをAPIキー持ち込み（BYOK）で利用可能</li><li>選択中のテキストをその場で書き換える「サイレントコマンド」とMCPサーバー（外部ツール連携プロトコル）をサポート</li><li>サードパーティ製拡張機能をサンドボックス化されたiframeで安全に実行し、公式ストアから配布できる拡張システムを搭載</li><li>Raycastのスニペット・クイックリンク・ホットキーをインポートできる移行ツールを提供</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> RaycastがmacOS専用であるのに対し、asyarはmacOS・Windows・Linux対応のクロスプラットフォームランチャーとして注目されている。ElectronではなくTauri（Rustベースのデスクトップフレームワーク）を採用することでインストールサイズ約1/3・低メモリ・高速起動を実現しており、パフォーマンス面での差別化が評価されている。ローカルファースト設計とOSキーチェーンを使ったデータ暗号化によりプライバシーも重視されている点も支持を集めている。</p>
+<h3>どんな人に役立つか</h3><p>RaycastやAlfredのような高機能ランチャーをWindowsやLinuxでも使いたい開発者に特に向いている。AIエージェント・ウィンドウ管理・クリップボード履歴などを軽量な一つのツールにまとめたいパワーユーザーや、プライバシーを重視してローカルでデータを管理したい人にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>Tauri（RustベースのデスクトップアプリフレームワークでElectronより軽量）とSvelte 5でUIを構築し、ネイティブパフォーマンスを実現</li><li>OSキーチェーンで暗号化鍵を管理するローカルファースト設計で、パスワードや既知のシークレット形式を自動フィルタリング・リダクション</li><li>サードパーティ拡張機能をサンドボックス化されたiframeで分離し、マニフェストで宣言した権限のみを付与するセキュアな拡張アーキテクチャ</li><li>MCP（Model Context Protocol）サーバーに対応し、AIエージェントとnpxやuvxで起動する外部ツールを連携させる仕組みを内蔵</li><li>Bunとuvをオンデマンドでダウンロードするバンドルランタイムにより、追加インストールなしでスクリプト実行環境を提供</li></ul>
+<h3>試し方</h3>
+<ol><li>curlスクリプトまたはHomebrewでインストールする（macOS・Linux）</li><li>LinuxのWayland環境ではグローバルホットキーが使えないため、コンポジター設定でデスクトップショートカットに`asyar-summon`コマンドを割り当てる</li><li>デフォルトのグローバルホットキー（Cmd+K / Ctrl+K）でランチャーを呼び出す</li></ol>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/Xoshbin/asyar/main/install.sh | sh
+brew install --cask asyar</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-15.html#h-xoshbin__asyar">2026-12-15 はてブ</a>
+<span class="src hatena">はてなブックマーク 2位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

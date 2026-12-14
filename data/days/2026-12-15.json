@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-15",
+  "collectedAt": "2026-12-15T07:09:38+09:00",
+  "entries": [
+    {
+      "repo": "LewisOrton/tailremote",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "0.5 MB native remote desktop host for macOS & Windows over Tailscale, LAN, or WireGuard. View in any browser, no client app.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "rokartur/rscode",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "Visual Studio Code, rebuilt in Rust",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "wide-trace/open-higgsfield",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gelenmedya/rustyfiles",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "language": "HLSL",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "abhinavxd/libredesk",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "cursor/plugins",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "fif7y/dimble",
+        "source": "hatena",
+        "desc": "A calm menu bar for your Mac. Hides the icons you don't need until you do.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 5,
+        "sourceRank": 1
+      },
+      {
+        "repo": "Xoshbin/asyar",
+        "source": "hatena",
+        "desc": "The power of Raycast. The speed of Alfred. Privacy by design.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 2
+      },
+      {
+        "repo": "nilbuild/tinyhand",
+        "source": "hatena",
+        "desc": "A tiny hand on a stick that points at things on your Mac screen.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      },
+      {
+        "repo": "labstack/pitot",
+        "source": "hatena",
+        "desc": "Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 4
+      }
+    ]
+  }
+}

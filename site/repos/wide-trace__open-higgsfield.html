@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wide-trace/open-higgsfield | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🖼️</div><div>
+<h1>wide-trace/open-higgsfield</h1>
+<div class="meta"><span>TypeScript</span>
+<span>初掲載 2026-12-15（Trendshift 7位）</span>
+<a class="gh" href="https://github.com/wide-trace/open-higgsfield" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="wide-trace__open-higgsfield" data-repo="wide-trace/open-higgsfield" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">画像・動画を1つのプロンプトバーで生成できるオープンソーススタジオ</p>
+<h3>何ができるか</h3><ul><li>画像8モデル・動画30モデルの計38種類を1つのプロンプトバーから選択して生成できる</li><li>1回の送信で最大4件を並行バッチ実行し、完了まで自動ポーリングで結果を取得する</li><li>ギャラリーは画像・動画・アセット・お気に入りの4スコープをマソンリーグリッドで表示し、一括選択・ダウンロード・削除ができる</li><li>過去の生成履歴はブラウザのIndexedDBに最大60件保存され、お気に入りは優先的に残される</li><li>失敗・NSFW・キャンセルされた生成もタイルとして残り、ワンクリックでリトライできる</li><li>ブラウザからホスト版をそのまま使えるほか、自己ホスティングにも対応している</li></ul>
+<h3>なぜ注目されているか</h3><p>Higgsfield AIは有料サブスクリプション制のスタジオだが、このプロジェクトはその無料・オープンソース代替として公開されており、コストなしで同等の生成機能を試せる点が注目されている。<span class="guess">推測</span> 動画生成モデルが30種類と豊富なため、最新の動画生成AIを手軽に比較したい開発者やクリエイターのニーズに応えているとみられる。</p>
+<h3>どんな人に役立つか</h3><p>Higgsfield AI系の画像・動画生成モデルをサブスクなしで試したい開発者やクリエイターに適している。自己ホスティングが可能なため、プライベートな環境での検証が必要な企業や研究者にも活用できる。</p>
+<h3>技術的なポイント</h3><ul><li>Next.js（Reactベースのフルスタックフレームワーク）とTypeScriptで構築され、ブラウザからは生成APIを直接呼ばずサーバーアクション経由でリクエストする設計になっている</li><li>モデルカタログを単一の真実源（Single Source of Truth）として扱うことで、新モデルの追加時にスタジオ本体のコード変更が不要になっている</li><li>ファイルアップロードにはVercel Blob（Vercelが提供するクラウドオブジェクトストレージ）を使用している</li><li>生成履歴の永続化にはIndexedDB（ブラウザ組み込みの大容量キー・バリューストア）を採用し、プラットフォームキーはhttpOnlyクッキーに保存してセキュリティを確保している</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンする</li><li>pnpm install で依存パッケージをインストールする</li><li>環境変数 HF_API_BASE_URL と OPEN_HIGGSFIELD_READ_WRITE_TOKEN を設定する</li><li>pnpm dev で開発サーバーを起動する</li><li>ブラウザで http://localhost:3000 を開き、プラットフォームキー（id:secret 形式）を追加する</li></ol>
+<pre><code>pnpm install
+pnpm dev
+pnpm build
+pnpm start</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-15.html#d-wide-trace__open-higgsfield">2026-12-15</a>
+<span class="src trendshift">Trendshift 7位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>labstack/pitot | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🔍</div><div>
+<h1>labstack/pitot</h1>
+<div class="meta"><span>Go</span>
+<span>初掲載 2026-12-15（はてなブックマーク 4位）</span>
+<a class="gh" href="https://github.com/labstack/pitot" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="labstack__pitot" data-repo="labstack/pitot" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">1バイナリ・1ディレクトリで動くOTLP収集・Parquet保存・DuckDB分析の可観測性プラットフォーム</p>
+<h3>何ができるか</h3><ul><li>OTLPのgRPCおよびHTTPでトレース・ログ・メトリクスの3種のテレメトリを取り込める</li><li>テレメトリデータをApache Parquet形式でローカル保存し、DuckDB（組み込みOLAPデータベース）で高速クエリが可能</li><li>ExploreビューとPitotQL構文を使ってAIプロバイダー不要でテレメトリを検索・分析できる</li><li>AnthropicまたはOpenAIと連携することで自然言語（チャット）でテレメトリを調査できる</li><li>MCP（Model Context Protocol）サーバーを内蔵し、OAuth経由で外部AIエージェントにクエリツールを提供できる</li><li>エラーレート・レイテンシ・スループット・ログ量のダッシュボードとアラートを標準装備</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> DatadogのようなSaaSは高価で、GrafanaスタックはLoki・Tempo・Mimirと多数のコンポーネントを必要とするため、シンプルなセルフホストの選択肢が求められていた。<span class="guess">推測</span> Pitotは外部サービス不要で1プロセス・1データディレクトリにすべての機能を集約しており、8vCPU環境で毎秒50万件超のOTLPアイテムを処理できる高性能も注目点となっている。</p>
+<h3>どんな人に役立つか</h3><p>商用SaaSのコスト削減を目指すスタートアップや、KubernetesなしでオブザーバビリティをVMやサーバーに簡単に構築したい開発者・小規模チームに向いている。AIエージェントからテレメトリを参照させたいMCPユーザーにも適している。</p>
+<h3>技術的なポイント</h3><ul><li>実装言語はGoで、CgoとBun+Node.jsを組み合わせてReact製UIを含むシングルバイナリをビルドする</li><li>テレメトリの永続化にはApache Parquet（列指向フォーマット）を使い、DuckDB（組み込みOLAPエンジン）でクエリを実行する</li><li>制御データ（ユーザー・設定）はSQLiteに保存し、DuckDBのクエリ状態は必要に応じて再構築できる設計</li><li>MCP（Model Context Protocol）サーバーを内蔵しOAuth認証を介して外部AIエージェントに型付きクエリツールを公開する</li><li>CalVerバージョニング（例: v2026.11.0-alpha）を採用し、Docker Hub・GHCRにイメージを配布している</li></ul>
+<h3>試し方</h3>
+<ol><li>Dockerを使う場合はポート7520をマッピングし、データボリュームとPITOT_AUTH_CODE_SECRETを設定してコンテナを起動する</li><li>初回起動時に表示されるセットアップURLにアクセスして管理者アカウントを作成する</li><li>OTLPエクスポーターまたはOpenTelemetry Collectorのエンドポイントを取り込みトークン付きでPitotに向ける</li><li>ネイティブバイナリの場合はインストールスクリプトでバイナリを取得しPITOT_AUTH_CODE_SECRETを設定してpitotコマンドを実行する</li></ol>
+<pre><code>docker run -p 7520:7520 -v pitot-data:/data -e PITOT_AUTH_CODE_SECRET=&lt;secret&gt; labstack/pitot
+curl -fsSL https://github.com/labstack/pitot/releases/latest/download/install.sh | bash
+pitot</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-15.html#h-labstack__pitot">2026-12-15 はてブ</a>
+<span class="src hatena">はてなブックマーク 4位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

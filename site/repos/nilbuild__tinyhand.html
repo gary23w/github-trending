@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nilbuild/tinyhand | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>nilbuild/tinyhand</h1>
+<div class="meta">
+<span>初掲載 2026-12-15（はてなブックマーク 3位）</span>
+<a class="gh" href="https://github.com/nilbuild/tinyhand" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="nilbuild__tinyhand" data-repo="nilbuild/tinyhand" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Mac画面に小さな手のポインターを表示してプレゼン中に物を指し示すmacOSアプリ</p>
+<h3>何ができるか</h3><ul><li>画面上に小さな手のカーソルを重ねて表示し、プレゼンや画面共有で注目箇所を視覚的に指し示せる</li><li>クリックでタップ音つきのタップアニメーションを再生し、ドラッグで自由に線を描画できる</li><li>⌘キーを押しながらドラッグすると線の端に矢印を付けて描画できる</li><li>36種類の手のスタイルとレーザードットから外見を自由に選択できる</li><li>tinyhand://カスタムURLスキームを使って、シェルスクリプトや自動化ツールからアプリを操作できる</li><li>実行中の状態をstate.jsonファイルに書き出すため、外部ツールと連携した状態監視ができる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 画面共有やオンラインプレゼンが一般化する中で、シンプルかつ視覚的に注目箇所を示せるツールへの需要が高まっていると考えられる。Homebrewでワンコマンドでインストールできる手軽さと、URLスキームによる自動化への対応が開発者コミュニティで注目される要因と推測される。</p>
+<h3>どんな人に役立つか</h3><p>オンラインプレゼンや画面共有を頻繁に行うエンジニア・教育者・デザイナーに特に役立つ。自動化スクリプトやランチャーアプリ（Raycastなど）と組み合わせてポインターをすばやく切り替えたいパワーユーザーにも適している。</p>
+<h3>技術的なポイント</h3><ul><li>macOS 13（Ventura）以降のApple SiliconおよびIntelチップ両対応のネイティブmacOSアプリ</li><li>アクセシビリティ権限（Accessibility permission）を利用してクリックをタップアニメーションとして検知・表示する仕組みを採用</li><li>tinyhand://カスタムURLスキーム（URL scheme）を実装しており、open -g コマンドや他アプリからプログラム制御が可能</li><li>実行中の状態を~/Library/Application Support/TinyHand/state.jsonに逐次書き出すファイルベースの状態管理を採用</li><li>MITライセンスのオープンソースとして公開</li></ul>
+<h3>試し方</h3>
+<ol><li>Homebrewが未インストールの場合はhttps://brew.shから先にインストールする</li><li>以下のコマンドでTinyHandをインストールする</li><li>アプリを起動してシステム設定のアクセシビリティ権限をTinyHandに許可する</li><li>⌃⌥H（Control+Option+H）キーを押して手のポインターを表示し、画面をクリックまたはドラッグして試す</li></ol>
+<pre><code>brew install --cask tinyhand
+open -g tinyhand://toggle</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-15.html#h-nilbuild__tinyhand">2026-12-15 はてブ</a>
+<span class="src hatena">はてなブックマーク 3位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

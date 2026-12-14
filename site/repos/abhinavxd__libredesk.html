@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>abhinavxd/libredesk | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🔍</div><div>
+<h1>abhinavxd/libredesk</h1>
+<div class="meta"><span>Go</span>
+<span>初掲載 2026-12-15（Trendshift 17位）</span>
+<a class="gh" href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="abhinavxd__libredesk" data-repo="abhinavxd/libredesk" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">シングルバイナリで動くオープンソースのセルフホスト型カスタマーサポートデスク</p>
+<h3>何ができるか</h3><ul><li>メール・ライブチャット・WhatsApp（Meta Cloud API経由）を一元管理できる共有受信トレイを提供する</li><li>ナレッジベースをもとにAIアシスタントがライブチャットに自動回答し、必要時に人間のエージェントへ引き継ぐ</li><li>AIコパイロットが返信の下書き作成・会話の要約・回答検索をエージェントに対して支援する</li><li>タグ付け・担当者割り当て・ルーティングなどを自動化するワークフロー機能とSLA管理を備える</li><li>Google・Microsoft・任意のOIDCプロバイダーによるSSO（シングルサインオン）とロールベースの権限管理をサポートする</li><li>CSAT（顧客満足度）アンケートと分析ダッシュボードでサポート品質を継続的に計測できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> ZendeskやIntercomなどの商用SaaSは月額コストが高く、データの管理権もベンダー側にある。LibreDeskはシングルバイナリで自己ホスト可能なため、コスト削減とデータ主権の両立を求めるチームに注目されている。<span class="guess">推測</span> Chatwootに似た立ち位置ながら、AIアシスタント機能やSLA管理を標準搭載している点が差別化要因とみられる。</p>
+<h3>どんな人に役立つか</h3><p>コストを抑えて自社サーバー上でカスタマーサポートを運用したい中小企業や開発者向け。外部SaaSにデータを預けたくないプライバシー重視のチームや、既存ツールをOSSで置き換えたいエンジニアにも適している。</p>
+<h3>技術的なポイント</h3><ul><li>バックエンドはGo言語で実装されており、シングルバイナリとして配布されるため依存関係のインストールが不要</li><li>フロントエンドはVue.js 3とShadcn UI（Tailwind CSS製のコンポーネントライブラリ）で構築されている</li><li>データストアにPostgreSQL（リレーショナルDB）とRedis（キャッシュ・キュー）を使用する</li><li>Meta Cloud APIを通じてWhatsAppチャネルと連携し、OIDCプロトコルでSSOを実現している</li><li>DockerおよびRailwayへのワンクリックデプロイに対応しており、セットアップの敷居が低い</li></ul>
+<h3>試し方</h3>
+<ol><li>docker-compose.ymlとconfig.sample.tomlをダウンロードする</li><li>config.sample.tomlをconfig.tomlにコピーして設定を編集する</li><li>docker compose up -d でコンテナを起動する</li><li>docker exec コマンドでシステムユーザーのパスワードを設定する</li><li>ブラウザで http://localhost:9000 を開き、ユーザー名「System」でログインする</li></ol>
+<pre><code>curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml
+curl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml
+cp config.sample.toml config.toml
+docker compose up -d
+docker exec -it libredesk_app ./libredesk --set-system-user-password</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-15.html#d-abhinavxd__libredesk">2026-12-15</a>
+<span class="src trendshift">Trendshift 17位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

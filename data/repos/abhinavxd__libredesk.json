@@ -1,0 +1,39 @@
+{
+  "repo": "abhinavxd/libredesk",
+  "language": "Go",
+  "readme": true,
+  "oneLiner": "シングルバイナリで動くオープンソースのセルフホスト型カスタマーサポートデスク",
+  "features": [
+    "メール・ライブチャット・WhatsApp（Meta Cloud API経由）を一元管理できる共有受信トレイを提供する",
+    "ナレッジベースをもとにAIアシスタントがライブチャットに自動回答し、必要時に人間のエージェントへ引き継ぐ",
+    "AIコパイロットが返信の下書き作成・会話の要約・回答検索をエージェントに対して支援する",
+    "タグ付け・担当者割り当て・ルーティングなどを自動化するワークフロー機能とSLA管理を備える",
+    "Google・Microsoft・任意のOIDCプロバイダーによるSSO（シングルサインオン）とロールベースの権限管理をサポートする",
+    "CSAT（顧客満足度）アンケートと分析ダッシュボードでサポート品質を継続的に計測できる"
+  ],
+  "why": "推測: ZendeskやIntercomなどの商用SaaSは月額コストが高く、データの管理権もベンダー側にある。LibreDeskはシングルバイナリで自己ホスト可能なため、コスト削減とデータ主権の両立を求めるチームに注目されている。推測: Chatwootに似た立ち位置ながら、AIアシスタント機能やSLA管理を標準搭載している点が差別化要因とみられる。",
+  "whoFor": "コストを抑えて自社サーバー上でカスタマーサポートを運用したい中小企業や開発者向け。外部SaaSにデータを預けたくないプライバシー重視のチームや、既存ツールをOSSで置き換えたいエンジニアにも適している。",
+  "tech": [
+    "バックエンドはGo言語で実装されており、シングルバイナリとして配布されるため依存関係のインストールが不要",
+    "フロントエンドはVue.js 3とShadcn UI（Tailwind CSS製のコンポーネントライブラリ）で構築されている",
+    "データストアにPostgreSQL（リレーショナルDB）とRedis（キャッシュ・キュー）を使用する",
+    "Meta Cloud APIを通じてWhatsAppチャネルと連携し、OIDCプロトコルでSSOを実現している",
+    "DockerおよびRailwayへのワンクリックデプロイに対応しており、セットアップの敷居が低い"
+  ],
+  "tryIt": {
+    "steps": [
+      "docker-compose.ymlとconfig.sample.tomlをダウンロードする",
+      "config.sample.tomlをconfig.tomlにコピーして設定を編集する",
+      "docker compose up -d でコンテナを起動する",
+      "docker exec コマンドでシステムユーザーのパスワードを設定する",
+      "ブラウザで http://localhost:9000 を開き、ユーザー名「System」でログインする"
+    ],
+    "commands": [
+      "curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml",
+      "curl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml",
+      "cp config.sample.toml config.toml",
+      "docker compose up -d",
+      "docker exec -it libredesk_app ./libredesk --set-system-user-password"
+    ]
+  }
+}

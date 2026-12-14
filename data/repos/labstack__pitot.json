@@ -1,0 +1,36 @@
+{
+  "repo": "labstack/pitot",
+  "language": "Go",
+  "readme": true,
+  "oneLiner": "1バイナリ・1ディレクトリで動くOTLP収集・Parquet保存・DuckDB分析の可観測性プラットフォーム",
+  "features": [
+    "OTLPのgRPCおよびHTTPでトレース・ログ・メトリクスの3種のテレメトリを取り込める",
+    "テレメトリデータをApache Parquet形式でローカル保存し、DuckDB（組み込みOLAPデータベース）で高速クエリが可能",
+    "ExploreビューとPitotQL構文を使ってAIプロバイダー不要でテレメトリを検索・分析できる",
+    "AnthropicまたはOpenAIと連携することで自然言語（チャット）でテレメトリを調査できる",
+    "MCP（Model Context Protocol）サーバーを内蔵し、OAuth経由で外部AIエージェントにクエリツールを提供できる",
+    "エラーレート・レイテンシ・スループット・ログ量のダッシュボードとアラートを標準装備"
+  ],
+  "why": "推測: DatadogのようなSaaSは高価で、GrafanaスタックはLoki・Tempo・Mimirと多数のコンポーネントを必要とするため、シンプルなセルフホストの選択肢が求められていた。推測: Pitotは外部サービス不要で1プロセス・1データディレクトリにすべての機能を集約しており、8vCPU環境で毎秒50万件超のOTLPアイテムを処理できる高性能も注目点となっている。",
+  "whoFor": "商用SaaSのコスト削減を目指すスタートアップや、KubernetesなしでオブザーバビリティをVMやサーバーに簡単に構築したい開発者・小規模チームに向いている。AIエージェントからテレメトリを参照させたいMCPユーザーにも適している。",
+  "tech": [
+    "実装言語はGoで、CgoとBun+Node.jsを組み合わせてReact製UIを含むシングルバイナリをビルドする",
+    "テレメトリの永続化にはApache Parquet（列指向フォーマット）を使い、DuckDB（組み込みOLAPエンジン）でクエリを実行する",
+    "制御データ（ユーザー・設定）はSQLiteに保存し、DuckDBのクエリ状態は必要に応じて再構築できる設計",
+    "MCP（Model Context Protocol）サーバーを内蔵しOAuth認証を介して外部AIエージェントに型付きクエリツールを公開する",
+    "CalVerバージョニング（例: v2026.11.0-alpha）を採用し、Docker Hub・GHCRにイメージを配布している"
+  ],
+  "tryIt": {
+    "steps": [
+      "Dockerを使う場合はポート7520をマッピングし、データボリュームとPITOT_AUTH_CODE_SECRETを設定してコンテナを起動する",
+      "初回起動時に表示されるセットアップURLにアクセスして管理者アカウントを作成する",
+      "OTLPエクスポーターまたはOpenTelemetry Collectorのエンドポイントを取り込みトークン付きでPitotに向ける",
+      "ネイティブバイナリの場合はインストールスクリプトでバイナリを取得しPITOT_AUTH_CODE_SECRETを設定してpitotコマンドを実行する"
+    ],
+    "commands": [
+      "docker run -p 7520:7520 -v pitot-data:/data -e PITOT_AUTH_CODE_SECRET=<secret> labstack/pitot",
+      "curl -fsSL https://github.com/labstack/pitot/releases/latest/download/install.sh | bash",
+      "pitot"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>danieldaeschle/rusty-teams | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">⌨️</div><div>
+<h1>danieldaeschle/rusty-teams</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-15（Trendshift 15位）</span>
+<a class="gh" href="https://github.com/danieldaeschle/rusty-teams" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="danieldaeschle__rusty-teams" data-repo="danieldaeschle/rusty-teams" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">RustとGPUIフレームワーク製の非公式Microsoft Teamsネイティブクライアント</p>
+<h3>何ができるか</h3><ul><li>チャットとチャンネルでのメッセージ送受信（リッチテキストおよびスケジュール送信対応）</li><li>通話・会議への参加（画面共有・リアルタイム字幕あり）</li><li>Outlookカレンダーの表示とGoogleカレンダーとの統合</li><li>オフラインでも動作するローカル全文検索</li><li>オプションのローカルMCPサーバーによるAIエージェント連携（返信提案のみ、送信は本人が行う）</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 公式のTeamsクライアントは重く、管理者権限が必要な場合もあるため、軽量でネイティブ動作するRust製クライアントへの需要がある。RustのGPUIフレームワーク（Zed Editorと同じ基盤）を活用した先進的な取り組みとして注目されていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>Microsoft Teamsを日常的に使うエンジニアや開発者で、公式クライアントの重さや制限に不満を感じている人向け。管理者権限なしにインストールできるため、制約の多い企業環境にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>Rust言語とGPUIフレームワーク（Zed Editorの描画基盤）でネイティブUIを構築</li><li>サインイン時にTeams Webアプリをヘッドレスブラウザ（WebView2またはChromium/Firefox）で起動し、そのトークンをAPI呼び出しに流用することでパスワード不要の認証を実現</li><li>SQLiteによるローカルキャッシュでUI即時起動を実現し、Teamsのリアルタイムソケットで差分更新</li><li>MCP（Model Context Protocol）サーバーをオプションで内蔵し、AIエージェントがチャット読み取りや返信提案を実行可能</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンする</li><li>Linuxの場合は必要なシステムライブラリとclang 21以上をインストールする</li><li>以下のコマンドでビルド・起動する</li></ol>
+<pre><code>cargo run --release -p app</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-15.html#d-danieldaeschle__rusty-teams">2026-12-15</a>
+<span class="src trendshift">Trendshift 15位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
