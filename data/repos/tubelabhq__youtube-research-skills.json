@@ -1,0 +1,34 @@
+{
+  "repo": "TubeLabHQ/youtube-research-skills",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "AIエージェント向けYouTubeリサーチスキル集（ニッチ発掘・競合調査・収益化など）",
+  "features": [
+    "ニッチ発掘・検証スキルでYouTubeの参入余地があるジャンルを自動調査できる",
+    "アウトライア動画（再生数に対して異常に高い反応率の動画）をランキングで発見できる",
+    "競合チャンネルのスクリプト構成・タイトル・サムネイルのパターンを分析できる",
+    "コメント欄をマイニングして視聴者のニーズや不満を抽出できる",
+    "スポンサー候補のマッチングや収益化ギャップの発見をサポートする",
+    "Claude Code・Cursor・Codex・ChatGPT・Grokなど複数のAIエージェント環境で動作する"
+  ],
+  "why": "推測: YouTubeチャンネル運営の調査作業はAIエージェントが得意とする反復的なリサーチタスクであり、TubeLab MCPというデータ基盤と組み合わせることで引用付きレポートを自動生成できる点が注目されている。推測: Claude CodeやCursorなどのAIコーディングツールがエージェントスキルという形式を採用し始めており、その形式に対応した実用的なスキル集として需要がある。",
+  "whoFor": "YouTubeチャンネルを運営または立ち上げを検討しているクリエイターやマーケターに役立つ。AIエージェントを使ってリサーチ作業を自動化したいエンジニアにも適している。",
+  "tech": [
+    "TubeLab MCPをデータ層として利用し、動画・チャンネル・トランスクリプト・コメントデータを取得する",
+    "npx skills add コマンドで簡単にインストールでき、Claude CodeではプラグインマーケットプレイスからもインストールOK",
+    "MCPサーバーはhttps://public-api.tubelab.net/mcpにホストされており、OAuthまたはAPIキーで認証する",
+    "スキルはロール別（ニッチスカウト・バリデーター・トレンドアナリストなど6種）に分かれており、目的に応じて使い分けられる",
+    "検索やニッチ分析はクレジット消費だが、チャンネル・動画・コメント読み取りは無料"
+  ],
+  "tryIt": {
+    "steps": [
+      "npx skills add TubeLabHQ/youtube-research-skills を実行してスキルをインストールする",
+      "https://public-api.tubelab.net/mcp にTubeLab MCPを接続する（OAuthまたはAPIキーを設定）",
+      "Claude CodeなどのAIエージェント上でスキルを呼び出してリサーチを実行する"
+    ],
+    "commands": [
+      "npx skills add TubeLabHQ/youtube-research-skills",
+      "npx skills update --discover"
+    ]
+  }
+}

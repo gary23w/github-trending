@@ -1,0 +1,29 @@
+{
+  "repo": "horizon-rust/horizon",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "Minecraft 26.3をRustでゼロから書き直した高性能クライアント＆サーバー",
+  "features": [
+    "バニラのサバイバル・クリエイティブ・ハードコアモードでプレイできる。",
+    "招待コード・LAN・バニラおよびHorizonサーバー経由でマルチプレイヤーに対応している。",
+    "レンダリング距離最大1,024チャンク、HDR、コントローラーサポートなどグラフィック機能が豊富。",
+    "シェーダーパックや動的ライトに対応したMODシステムを備えている。",
+    "専用サーバーは高性能・低メモリ・ほぼ瞬時の起動を実現している。"
+  ],
+  "why": "推測: JavaベースのMinecraftに比べてRustの性能優位性（起動3.5倍速、FPS38%向上）が注目されている。RustでゲームエンジンレベルのMinecraft互換実装を公開したプロジェクトはほぼ前例がなく、オープンソースゲーム開発コミュニティからの関心も高い。",
+  "whoFor": "Minecraftをより高速・低負荷な環境で遊びたいプレイヤーや、RustによるゲームエンジンおよびMinecraftプロトコル実装を学びたい開発者に役立つ。自前のMinecraft: Java Edition 26.3のコピーが必要。",
+  "tech": [
+    "Rustで書かれており、メモリ安全性と高いパフォーマンスを両立している。",
+    "Windows（x64・ARM64）、macOS 12以降、Linux（x86-64）のクロスプラットフォームに対応している。",
+    "独自のMODシステムとシェーダーパック機能を実装している。",
+    "ライセンスはLGPL v3（MIT移行前のコードはMIT）で、Open Collectiveによる支援を受けている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Minecraft: Java Edition 26.3を自分で用意する。",
+      "playhorizon.devまたはGitHub ReleasesからHorizonをダウンロードする。",
+      "インストールガイドに従ってセットアップする。"
+    ],
+    "commands": []
+  }
+}

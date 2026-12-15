@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>facebookresearch/code-proof | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🔎</div><div>
+<h1>facebookresearch/code-proof</h1>
+<div class="meta">
+<span>初掲載 2026-12-16（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/facebookresearch/code-proof" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="facebookresearch__code-proof" data-repo="facebookresearch/code-proof" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Lean 4を使ってコードのバグを発見し、CコードのバグがないことをAIエージェントで証明するスキル</p>
+<h3>何ができるか</h3><ul><li>breezeレーンで任意言語の数関数のバグを数分で自動発見できる</li><li>flightレーンで多数の関数・プロトコルにまたがるバグを数日〜数週間かけて網羅的に探索できる</li><li>certレーンでLinux x86_64上のCコードについてバグの不在を形式証明できる</li><li>15言語分のブートストラップ済みセマンティクスが同梱されており、エージェントが必要に応じて拡張する</li><li>証明結果は.code-proof/配下に出力され、ソースコードは変更されない</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 形式検証（プログラムが仕様を満たすことを数学的に証明する手法）をAIエージェントで自動化するという試みは研究・産業両面で注目度が高く、FacebookResearch発という信頼性もあって関心を集めている。<span class="guess">推測</span> Lean 4という定理証明支援系と実際のコードを組み合わせる実用的なアプローチが、セキュリティや品質保証の分野で評価されている。</p>
+<h3>どんな人に役立つか</h3><p>高い信頼性が求められるCコードを書くシステムプログラマーやセキュリティエンジニアに適している。形式検証やLean 4に興味のある研究者や学生が実践的な使い方を学ぶ場としても活用できる。</p>
+<h3>技術的なポイント</h3><ul><li>Lean 4（定理証明支援系）を使ってコードの仕様を証明または反証する</li><li>breezeは対象コードを小規模なLean言語でモデル化し、反例を実コードで再現確認する</li><li>flightはコードをLeanのセマンティクスに変換し、言語処理系のコンパイラ・インタープリタと照合しながら検証する</li><li>certはCompCert（Coqで証明されたCコンパイラ）の形式セマンティクスを利用してCコードの安全性を証明する</li><li>インストールにはbash・Python 3.11以上・git・jq・Lean（elan経由）が必要で、certにはさらにgccとrustcが必要</li></ul>
+<h3>試し方</h3>
+<ol><li>Claude Codeのプラグインマーケットプレイス、npx skills add、またはgh skill installでインストールする</li><li>対象リポジトリのチェックアウトでスキルを実行すると、使用前に必要ツールの事前チェックが行われる</li><li>結果は.code-proof/{breeze,flight,cert}/ディレクトリに出力される</li></ol>
+<pre><code>npx skills add facebookresearch/code-proof
+gh skill install facebookresearch/code-proof
+bash install.sh</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-16.html#h-facebookresearch__code-proof">2026-12-16 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>15 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
