@@ -1,0 +1,40 @@
+{
+  "repo": "zju3dv/INTACT-JEPA",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "目標意図から行動を直接予測する、探索不要のロボット制御用ワールドモデル",
+  "features": [
+    "JEPA（Joint Embedding Predictive Architecture）を用いてRGBの軌跡から意図→行動の対応を学習し、推論時に行動探索（CEMやMPPI）を不要にする。",
+    "タスク固有モデルで1エポック学習後に95.61%の成功率を達成する。",
+    "レイテンシ3.9〜4.8msでの直接行動読み出し（Direct inference）をサポートする。",
+    "タスク固有設定と4タスク共有エンコーダ設定の両方でトレーニング・評価できる。",
+    "SADLとの組み合わせで、1エポック後の成功率を28.2%から95.6%に向上させる。"
+  ],
+  "why": "推測: 従来のワールドモデルは「この行動をとると何が起こるか」を予測するが、実際の制御では「この意図を実現するにはどの行動か」という逆問題が必要だった。INTACTはその対応関係をエンドツーエンドで学習し、探索なしで高精度な制御を実現したことで注目されている。",
+  "whoFor": "ロボット工学・強化学習・ワールドモデルを研究する大学院生や研究者に役立つ。ゴール条件付き制御（goal-conditioned control）の実装や再現を行いたい人にも適している。",
+  "tech": [
+    "JEPA（Joint Embedding Predictive Architecture）：画像の潜在空間で予測を行い、ピクセル再構成を不要にするアーキテクチャ。",
+    "等形写像（Isomorphic mapping）：ローカル意図とゴール意図を同一の4スロット入力文法・パラメータで扱うことで、一貫した予測器グラフを実現する。",
+    "エンドツーエンドな行動勾配伝播により、行動に有効な視覚情報を保持しつつ不要なノイズを抑制する。",
+    "PyTorch 2.6.0・CUDA 12.4・Ubuntu 22.04の環境でbashスクリプトによるロック済み環境インストールをサポートする。",
+    "Lanceフォーマットを使ったデータセット管理と、既存HDF5データからの変換ツールを提供する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンし、scripts/install.sh cu124でCUDA環境をセットアップする。",
+      ".env.exampleをコピーしてローカルのデータセットパスと出力先を設定する。",
+      "公式LeWMデータセットを用意し、必要に応じてHDF5→Lance形式に変換する。",
+      "スモークテストで動作確認後、本番トレーニングを実行する。"
+    ],
+    "commands": [
+      "git clone https://github.com/zju3dv/INTACT-JEPA.git",
+      "cd INTACT-JEPA",
+      "bash scripts/install.sh cu124",
+      "source .venv/bin/activate",
+      "cp .env.example .env",
+      "source scripts/fleet_env.sh",
+      "\"$INTACT_PYTHON\" scripts/verify_install.py --require-cuda",
+      "CUDA_VISIBLE_DEVICES=0 bash scripts/train.sh goal pusht --smoke --run-name smoke_goal_pusht"
+    ]
+  }
+}

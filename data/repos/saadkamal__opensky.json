@@ -1,0 +1,39 @@
+{
+  "repo": "saadkamal/opensky",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "音声またはテキストでデスクトップを操作するオープンソースのAIエージェント（OpenAI Skydiveの代替）",
+  "features": [
+    "音声またはテキストの指示でアプリを開いたり、ボタンをクリック・スクロール・入力したりできる",
+    "ChatGPT（Codex経由）・Gemini Live・Ollama等の複数AIモデルに対応している",
+    "Whisperによるローカル音声認識でAPIキーなしに音声制御できる",
+    "Gemini Liveを使ってリアルタイムの画面共有と音声でAIとやり取りできる",
+    "短い操作手順をワークフローとして保存して再実行できる",
+    "macOS・Windows・Linuxのクロスプラットフォームで動作する"
+  ],
+  "why": "推測: OpenAI SkydiveがmacOS 26以上の特定プランのみに限定されているのに対し、Openskeyは無料かつクロスプラットフォームで同等機能を提供する点で注目されている。ローカルモデルや複数のAIプロバイダーを選択できる自由度の高さも支持されていると考えられる。",
+  "whoFor": "繰り返しのデスクトップ操作を自動化したい人や、音声でPCを操作したいユーザーに向いている。特にプライバシーを重視してローカルでAI処理を行いたい人、またはChatGPT等のサブスクリプションを既に持っていてデスクトップ自動化に活用したい人に役立つ。",
+  "tech": [
+    "Electronベース（JavaScript）でmacOS・Windows・Linuxに対応したデスクトップアプリ",
+    "OpenAI Realtime API・Gemini Live・ローカルOllama等に対応したプラガブルな接続アーキテクチャ",
+    "OpenAI Whisperをローカル実行することで、音声認識データを外部に送らずに処理できる",
+    "デスクトップのアクセシビリティAPIを利用してUI要素を検出・操作するターゲティング機能",
+    "コントローラーのスティックドリフト対策としてポインター許容度設定を持つ"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubのリリースページからOS対応のインストーラーをダウンロードする（macOS: DMG、Windows: EXE、Linux: AppImage）",
+      "インストール後、アプリを起動してSettings → Connectionからモデルを選択する",
+      "macOSはアクセシビリティとスクリーン録画の権限を許可する",
+      "Ctrl+SpaceでOpenskyバーを表示して、テキストまたは音声で指示を入力する"
+    ],
+    "commands": [
+      "label Hello",
+      "open downloads",
+      "show numbers",
+      "click 2",
+      "scroll down",
+      "opensky --stop"
+    ]
+  }
+}

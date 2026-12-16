@@ -1,0 +1,34 @@
+{
+  "repo": "Panniantong/Agent-Reach",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "AIエージェントがTwitter・Reddit・YouTube・小紅書などを直接検索・閲覧できるCLIツール",
+  "features": [
+    "Bilibili・YouTube・小紅書・Reddit・X・GitHub・V2EXなど13以上のプラットフォームの検索と読み取りをCLIコマンド一本で統一的に操作できる。",
+    "ログインが必要なサイトには専用ブラウザを使い、ユーザーの既存Chromeログインを複製して利用する（元ブラウザは変更しない）。",
+    "動画・ポッドキャストの字幕取得や音声文字起こし（Groq/OpenAI Key使用）ができる。",
+    "各プラットフォームのアクションには「優先ツール→失敗時の代替ツール」という有順リストが設定されており、ツール障害時に自動でフォールバックする。",
+    "uv経由でインストールし、AIエージェントに一行のURLを渡すだけで自動セットアップできる。"
+  ],
+  "why": "推測: Claude CodeやCodexなどのCLI AIエージェントは自前の検索機能を持つが、ログイン必須サイト・中国語プラットフォーム・動画コンテンツなどには手が届かない。Agent Reachはその「届かない部分」を補うために急速に注目され、GitHubトレンド1位も獲得した。",
+  "whoFor": "Claude CodeやHermes AgentなどのCLI AIエージェントユーザーが、エージェントのWeb情報収集能力を拡張したい場合に役立つ。B站・小紅書・雪球など中国語プラットフォームの情報を扱う開発者や研究者にも適している。",
+  "tech": [
+    "各プラットフォームのアクションを「優先→代替」の有順ツールリストで抽象化し、上流ツールの障害に強い構成をとっている。",
+    "ログイン管理には専用Chromiumブラウザを利用し、ユーザーのChromeプロファイルからCookieを安全に複製する方式をとっている。",
+    "GroqまたはOpenAI APIを利用して動画・ポッドキャストの音声を文字起こしする機能が含まれている。",
+    "全データは~/.agent-reach/ディレクトリに集約され、アンインストールが容易な設計になっている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "AIエージェント（Claude Codeなど）に「帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md」と送る。",
+      "エージェントの指示に従い、uvのインストールやコマンド実行の許可を与える。",
+      "インストール後、agent-reach channelsでサポート済みプラットフォームを確認する。",
+      "agent-reach bilibili search \"検索キーワード\" のように使う。"
+    ],
+    "commands": [
+      "agent-reach channels",
+      "agent-reach bilibili search \"大模型\"",
+      "agent-reach read https://www.v2ex.com/t/123"
+    ]
+  }
+}

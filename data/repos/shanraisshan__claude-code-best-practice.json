@@ -1,0 +1,31 @@
+{
+  "repo": "shanraisshan/claude-code-best-practice",
+  "language": "HTML",
+  "readme": true,
+  "oneLiner": "Claude Code のベストプラクティスをコミュニティが集約したリファレンス集",
+  "features": [
+    "サブエージェント・コマンド・スキル・フック・MCP サーバーなど Claude Code の主要機能ごとにベストプラクティスをまとめている。",
+    "各機能に「ベストプラクティス文書」と「実装例」へのリンクが付いており、概念理解から実装まで一貫して追える。",
+    "コミュニティのエンジニアや研究者が X（旧Twitter）に投稿したヒントをバッジ付きで収集・整理している。",
+    "Orchestration Workflow（Command→Agent→Skill パターン）の図解と実装例が含まれている。",
+    "Auto Mode・Fast Mode・Advisor・Agent Teams など最新ベータ機能の使い方も随時追加されている。"
+  ],
+  "why": "推測: Claude Code の機能が急速に増えており、公式ドキュメントだけでは全体像を把握しにくいため、実践的なノウハウを一か所に集めたリポジトリとして注目されている。GitHub Trending 1位を獲得した実績もある。",
+  "whoFor": "Claude Code を使い始めた開発者から、エージェント設計を深掘りしたい上級者まで幅広く役立つ。AIコーディングアシスタントを業務に組み込もうとしているチームのリファレンスとしても適している。",
+  "tech": [
+    "Claude Code の設定ファイル（.claude/settings.json、CLAUDE.md）やディレクトリ構造を活用したベストプラクティスを実ファイルで示している。",
+    "スキル（SKILL.md）・コマンド（.claude/commands/）・エージェント（.claude/agents/）の3層アーキテクチャを実装例とともに解説している。",
+    "Claude Code 自身で README を更新するワークフローが組み込まれており、リポジトリ自体がClaudeで管理されているデモになっている。",
+    "GitHub Actions や GitLab CI/CD との連携、Dynamic Workflows（ultracode）など CI/CD 統合の事例も収録している。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンまたはブラウザで開き、README の CONCEPTS テーブルから関心のある機能を選ぶ。",
+      "各行の「Best Practice」バッジをクリックして best-practice/ フォルダの解説文書を読む。",
+      "「Implemented」バッジをクリックして implementation/ の実装例を参照し、自分のプロジェクトに応用する。"
+    ],
+    "commands": [
+      "git clone https://github.com/shanraisshan/claude-code-best-practice"
+    ]
+  }
+}

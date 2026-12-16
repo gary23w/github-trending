@@ -1,0 +1,35 @@
+{
+  "repo": "tenderlove/zruby",
+  "language": "",
+  "readme": true,
+  "oneLiner": "Zigで書かれた高速指向のRuby実装。AOTコンパイルとJITを目指す",
+  "features": [
+    "ZigでRubyインタプリタを実装しており、CRubyと高い互換性を持つ。",
+    "MMTk（高性能GCフレームワーク）とZig独自のセミスペースGCの2つのガベージコレクタを搭載している。",
+    "グリーンスレッドと非同期I/O（kqueue/epoll）、RactorによるCPU並列処理をサポートする。",
+    "RBS型アノテーションの強制、@frozenや@finalディレクティブなど静的保証機能を持つ。",
+    "組み込みのコードフォーマッタ（zruby fmt）とサンプリングプロファイラ（zruby profile）が付属する。",
+    "将来的にはAOTコンパイルと投機的JITによる大規模Rubyアプリの高速化を目指している。"
+  ],
+  "why": "推測: RubyコミッタのAaron Patterson（tenderlove）がZigでRubyを書くという実験的プロジェクトであり、ZJIT開発の知見を活かして注目を集めている。ZigはCレベルの速度と安全性を持つ新興言語であり、RubyランタイムをZigで実装するアプローチ自体が技術的に斬新である。",
+  "whoFor": "Rubyの処理系やコンパイラ技術に興味のある開発者・研究者向け。Zigを学びたいエンジニアや、将来的に高速なRuby実装を必要とするアプリケーション開発者にも参考になる。",
+  "tech": [
+    "Prismパーサ（Ruby公式の新パーサ）でASTを生成し、SSA形式のHIR（高レベル中間表現）とLIR（低レベル中間表現）を経て実行する。",
+    "レジスタ転送言語を使ったレジスタベースのVMで命令を実行する。",
+    "MMTk（Memory Management Toolkit）は複数のGCアルゴリズムをプラグイン可能にする汎用GCフレームワーク。",
+    "線形スキャンレジスタ割り当てと定数畳み込みを含む最適化コンパイラを搭載している。",
+    "CRubyのC拡張（ruby.hとmkmf）を実験的にサポートし、既存のgemとの互換性を高めている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Zigのmaster版、Ruby、Rustをインストールする。",
+      "リポジトリをサブモジュールごとクローンする。",
+      "zigコマンドでビルドし、zig-out/bin/zrubyバイナリを取得する。"
+    ],
+    "commands": [
+      "git clone --recursive https://github.com/tenderlove/zruby.git",
+      "cd zruby",
+      "zig build -Doptimize=ReleaseFast"
+    ]
+  }
+}

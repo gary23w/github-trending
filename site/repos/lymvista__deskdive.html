@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lymvista/DeskDive | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>lymvista/DeskDive</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-17（Trendshift 7位）</span>
+<a class="gh" href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="lymvista__deskdive" data-repo="lymvista/DeskDive" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">RustでできたOpenAI Skydive代替のオープンソース軽量デスクトップAIエージェント</p>
+<h3>何ができるか</h3><ul><li>16.3MBの単一Rustバイナリとして動作し、ElectronやChromiumなどの重いランタイムが不要。</li><li>DeepSeek、Gemini 4 Live、Ollama、OpenAI互換エンドポイントなど任意のAIモデルと接続できる。</li><li>5.74ms（中央値）での1080pリアルタイム画面キャプチャと10ms台の操作応答を実現。</li><li>Claude Code、Codex、Cursor、OpenCodeと連携するネイティブMCPのstdioサーバーを内蔵している。</li><li>マウス移動やEscキーで即座に制御を取り戻せる安全装置と、MCPからは迂回できないローカルの確認ゲートを備える。</li><li>Linux（X11）、macOS、Windowsのクロスプラットフォームで動作する。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> OpenAI SkydiveはmacOS専用かつ月額100〜500ドルのChatGPT Proが必要だが、DeskDiveは同等機能をMIT/Apache-2.0ライセンスで無料公開している。自分のAPIキーや自前のGPUを使えばコストを大幅に削減できる点と、任意のモデルを選べる自由度が注目を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>AIを使ってデスクトップ操作を自動化したい開発者や研究者に向いている。Claude CodeなどのAIコーディングツールと組み合わせてGUI操作を含む自動化パイプラインを構築したいエンジニアにも有用。</p>
+<h3>技術的なポイント</h3><ul><li>Rustで実装されており、単一バイナリにコンパイルされるため実行環境への依存が最小限。</li><li>MIT-SHM（Shared Memory Extension）を使ったX11の高速画面キャプチャで5.74ms（p50）を達成している。</li><li>MCP（Model Context Protocol）のstdioサーバーを内蔵しており、AIコーディングツールから直接デスクトップ操作を呼び出せる。</li><li>オプションのCUDAワーカーとして、ポインタ制御用Dexter-1-0.8BとビジュアルVerifier用VLX-Decide-1.0-2Bをローカル実行できる。</li><li>TOML設定ファイルでモデルプロファイルやルーターを切り替えられるホットスワップ対応アーキテクチャを採用している。</li></ul>
+<h3>試し方</h3>
+<ol><li>Linux/macOSのインストールスクリプトを実行してバイナリを取得する。</li><li>~/.config/deskdive/envファイルにGEMINI_API_KEYやDEEPSEEK_API_KEYを保存する。</li><li>deskdive doctorを実行してディスプレイキャプチャとモデルの接続状況を確認する。</li><li>deskdive runでインタラクティブセッションを開始するか、deskdive mcp --print-configでMCP設定を取得してAIエディタに追加する。</li></ol>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh
+mkdir -p ~/.config/deskdive &amp;&amp; chmod 700 ~/.config/deskdive
+printf &#x27;GEMINI_API_KEY=...\nDEEPSEEK_API_KEY=...\n&#x27; &gt; ~/.config/deskdive/env
+chmod 600 ~/.config/deskdive/env
+deskdive doctor
+deskdive run
+deskdive run --text-only --prompt &quot;Describe the active window.&quot;
+deskdive mcp --print-config
+cargo install --locked --git https://github.com/lymvista/DeskDive</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-17.html#d-lymvista__deskdive">2026-12-17</a>
+<span class="src trendshift">Trendshift 7位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

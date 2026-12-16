@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-17",
+  "collectedAt": "2026-12-17T07:09:36+09:00",
+  "entries": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Inginnng/EditHere",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "saadkamal/opensky",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "PopostAI/popost",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "LewisOrton/tailremote",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lymvista/DeskDive",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "doorlessai/explainer-video",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gelenmedya/rustyfiles",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mattpocock/skills",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "openai/plugins",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "OpenAI Plugins",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lostfnm/hotd0g",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "",
+      "language": "Objective-C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Minglink/dsh-infinite-gen-n",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "zju3dv/INTACT-JEPA",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "tenderlove/zruby",
+        "source": "hatena",
+        "desc": "A Ruby implementation in Zig",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 8,
+        "sourceRank": 1
+      },
+      {
+        "repo": "Zeta-walker/math-notes",
+        "source": "hatena",
+        "desc": "Lecture notes (PDF) published with GitHub Pages",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 7,
+        "sourceRank": 2
+      }
+    ]
+  }
+}

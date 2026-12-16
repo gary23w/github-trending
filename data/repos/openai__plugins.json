@@ -1,0 +1,30 @@
+{
+  "repo": "openai/plugins",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "OpenAI公式のCodexプラグインサンプル集とマーケットプレイス定義",
+  "features": [
+    "FigmaやNotion、iOS/macOSアプリ開発など実用的なCodexプラグインのサンプルが多数収録されている。",
+    "各プラグインはplugin.jsonマニフェストとskills/、.mcp.jsonなどの追加ファイルで構成される標準フォーマットに従っている。",
+    "デフォルトマーケットプレイス設定（marketplace.json）とAPIキーユーザー向け別設定（api_marketplace.json）を含む。",
+    "Figma、Notion、Expo、Netlify、Remotionなどサードパーティサービスとの連携プラグインが含まれる。",
+    "skills/、agents/、commands/、hooks.jsonなど複数のサーフェスタイプをサポートする拡張可能な構造になっている。"
+  ],
+  "why": "推測: OpenAIがCodexのプラグインエコシステムを公式リポジトリとして公開したことで、開発者がプラグインの実装方法を学ぶ標準的な参照先となっている。FigmaやNotionなどの主要ツールとの連携例が揃っており、実務でCodexを活用したいチームにとって具体的な出発点になる。",
+  "whoFor": "Codexにカスタムプラグインを追加したい開発者や、既存ツール（Figma、Notion等）とCodexを連携させたいチームに役立つ。プラグインのmanifest形式やスキル定義の書き方を学びたいエンジニアにも参考になる。",
+  "tech": [
+    "plugin.jsonマニフェストによるプラグイン定義と、skills/やagents/などのサーフェス別ディレクトリ構成を採用している。",
+    "MCP（Model Context Protocol）対応の.mcp.jsonサーフェスをサポートしており、外部ツールとの連携が標準化されている。",
+    "マーケットプレイスのJSONファイルでプラグインの一覧と参照先を管理するシンプルなディスカバリー機構を持つ。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンし、plugins/<name>/ディレクトリ以下のサンプルプラグインを参照する。",
+      "plugin.jsonマニフェストの構造を確認し、自分のプラグインの雛形を作成する。",
+      "marketplace.jsonに自作プラグインのエントリを追加してCodexに読み込ませる。"
+    ],
+    "commands": [
+      "git clone https://github.com/openai/plugins.git"
+    ]
+  }
+}

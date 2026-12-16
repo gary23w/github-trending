@@ -1,0 +1,25 @@
+{
+  "repo": "lostfnm/hotd0g",
+  "language": "Objective-C",
+  "readme": true,
+  "oneLiner": "iOS 15〜27.3 のサンドボックス脱出（0day）をデモするエクスプロイト実装",
+  "features": [
+    "siriactionsd の XPC インタフェースにある bookmarkデータ解決メソッドのアクセスチェック欠如を悪用する。",
+    "PhotosFileProvider のパス・トラバーサル（../を含むアイテム指定）と組み合わせて任意アプリのデータコンテナを読み書きできる。",
+    "LocalStorage の fsgetpath（inode→パス変換）を利用して /private/var/mobile/Library 以下にもアクセスできる。",
+    "iOS 15.0〜27.3 RC を対象とし、Keychain・TCC・ライブHealthデータを除くモバイルユーザー所有領域の読み書きが可能。",
+    "PoC コードと詳細な脆弱性解説が同梱されており、再現・検証がしやすい構成になっている。"
+  ],
+  "why": "推測: Appleへの報告から5ヶ月経過しても修正されず、他にも同脆弱性を入手した人物が現れたため研究者が0dayとして公開した。iOS のサンドボックスモデルに対する実証済みの攻撃手法として、セキュリティコミュニティで大きな注目を集めている。",
+  "whoFor": "iOSセキュリティ研究者や脆弱性解析を学ぶ学生に役立つ。サンドボックスエスケープの仕組みを理解したい開発者や、ペネトレーションテスト（侵入テスト）の事例研究としても参考になる。",
+  "tech": [
+    "siriactionsd の Mach サービス com.apple.siri.VoiceShortcuts.xpc に XPC（プロセス間通信）経由でアクセスする。",
+    "NSURL bookmarkData（ファイルへの参照をシリアライズしたデータ）を細工し、プロバイダを PhotosFileProvider に差し替えてパス・トラバーサルを実現する。",
+    "fsgetpath システムコールでinode番号をファイルパスに変換し、LocalStorage 経由でライブラリ領域にアクセスする。",
+    "Objective-C の XPC インタフェースを逆アセンブル・解析して、アクセス制御が欠落しているメソッドを特定している。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

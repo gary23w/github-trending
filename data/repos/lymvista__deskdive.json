@@ -1,0 +1,42 @@
+{
+  "repo": "lymvista/DeskDive",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "RustでできたOpenAI Skydive代替のオープンソース軽量デスクトップAIエージェント",
+  "features": [
+    "16.3MBの単一Rustバイナリとして動作し、ElectronやChromiumなどの重いランタイムが不要。",
+    "DeepSeek、Gemini 4 Live、Ollama、OpenAI互換エンドポイントなど任意のAIモデルと接続できる。",
+    "5.74ms（中央値）での1080pリアルタイム画面キャプチャと10ms台の操作応答を実現。",
+    "Claude Code、Codex、Cursor、OpenCodeと連携するネイティブMCPのstdioサーバーを内蔵している。",
+    "マウス移動やEscキーで即座に制御を取り戻せる安全装置と、MCPからは迂回できないローカルの確認ゲートを備える。",
+    "Linux（X11）、macOS、Windowsのクロスプラットフォームで動作する。"
+  ],
+  "why": "推測: OpenAI SkydiveはmacOS専用かつ月額100〜500ドルのChatGPT Proが必要だが、DeskDiveは同等機能をMIT/Apache-2.0ライセンスで無料公開している。自分のAPIキーや自前のGPUを使えばコストを大幅に削減できる点と、任意のモデルを選べる自由度が注目を集めていると考えられる。",
+  "whoFor": "AIを使ってデスクトップ操作を自動化したい開発者や研究者に向いている。Claude CodeなどのAIコーディングツールと組み合わせてGUI操作を含む自動化パイプラインを構築したいエンジニアにも有用。",
+  "tech": [
+    "Rustで実装されており、単一バイナリにコンパイルされるため実行環境への依存が最小限。",
+    "MIT-SHM（Shared Memory Extension）を使ったX11の高速画面キャプチャで5.74ms（p50）を達成している。",
+    "MCP（Model Context Protocol）のstdioサーバーを内蔵しており、AIコーディングツールから直接デスクトップ操作を呼び出せる。",
+    "オプションのCUDAワーカーとして、ポインタ制御用Dexter-1-0.8BとビジュアルVerifier用VLX-Decide-1.0-2Bをローカル実行できる。",
+    "TOML設定ファイルでモデルプロファイルやルーターを切り替えられるホットスワップ対応アーキテクチャを採用している。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Linux/macOSのインストールスクリプトを実行してバイナリを取得する。",
+      "~/.config/deskdive/envファイルにGEMINI_API_KEYやDEEPSEEK_API_KEYを保存する。",
+      "deskdive doctorを実行してディスプレイキャプチャとモデルの接続状況を確認する。",
+      "deskdive runでインタラクティブセッションを開始するか、deskdive mcp --print-configでMCP設定を取得してAIエディタに追加する。"
+    ],
+    "commands": [
+      "curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh",
+      "mkdir -p ~/.config/deskdive && chmod 700 ~/.config/deskdive",
+      "printf 'GEMINI_API_KEY=...\\nDEEPSEEK_API_KEY=...\\n' > ~/.config/deskdive/env",
+      "chmod 600 ~/.config/deskdive/env",
+      "deskdive doctor",
+      "deskdive run",
+      "deskdive run --text-only --prompt \"Describe the active window.\"",
+      "deskdive mcp --print-config",
+      "cargo install --locked --git https://github.com/lymvista/DeskDive"
+    ]
+  }
+}

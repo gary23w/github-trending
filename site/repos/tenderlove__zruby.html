@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tenderlove/zruby | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>tenderlove/zruby</h1>
+<div class="meta">
+<span>初掲載 2026-12-17（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/tenderlove/zruby" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="tenderlove__zruby" data-repo="tenderlove/zruby" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Zigで書かれた高速指向のRuby実装。AOTコンパイルとJITを目指す</p>
+<h3>何ができるか</h3><ul><li>ZigでRubyインタプリタを実装しており、CRubyと高い互換性を持つ。</li><li>MMTk（高性能GCフレームワーク）とZig独自のセミスペースGCの2つのガベージコレクタを搭載している。</li><li>グリーンスレッドと非同期I/O（kqueue/epoll）、RactorによるCPU並列処理をサポートする。</li><li>RBS型アノテーションの強制、@frozenや@finalディレクティブなど静的保証機能を持つ。</li><li>組み込みのコードフォーマッタ（zruby fmt）とサンプリングプロファイラ（zruby profile）が付属する。</li><li>将来的にはAOTコンパイルと投機的JITによる大規模Rubyアプリの高速化を目指している。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> RubyコミッタのAaron Patterson（tenderlove）がZigでRubyを書くという実験的プロジェクトであり、ZJIT開発の知見を活かして注目を集めている。ZigはCレベルの速度と安全性を持つ新興言語であり、RubyランタイムをZigで実装するアプローチ自体が技術的に斬新である。</p>
+<h3>どんな人に役立つか</h3><p>Rubyの処理系やコンパイラ技術に興味のある開発者・研究者向け。Zigを学びたいエンジニアや、将来的に高速なRuby実装を必要とするアプリケーション開発者にも参考になる。</p>
+<h3>技術的なポイント</h3><ul><li>Prismパーサ（Ruby公式の新パーサ）でASTを生成し、SSA形式のHIR（高レベル中間表現）とLIR（低レベル中間表現）を経て実行する。</li><li>レジスタ転送言語を使ったレジスタベースのVMで命令を実行する。</li><li>MMTk（Memory Management Toolkit）は複数のGCアルゴリズムをプラグイン可能にする汎用GCフレームワーク。</li><li>線形スキャンレジスタ割り当てと定数畳み込みを含む最適化コンパイラを搭載している。</li><li>CRubyのC拡張（ruby.hとmkmf）を実験的にサポートし、既存のgemとの互換性を高めている。</li></ul>
+<h3>試し方</h3>
+<ol><li>Zigのmaster版、Ruby、Rustをインストールする。</li><li>リポジトリをサブモジュールごとクローンする。</li><li>zigコマンドでビルドし、zig-out/bin/zrubyバイナリを取得する。</li></ol>
+<pre><code>git clone --recursive https://github.com/tenderlove/zruby.git
+cd zruby
+zig build -Doptimize=ReleaseFast</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-17.html#h-tenderlove__zruby">2026-12-17 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>8 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
