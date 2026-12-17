@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imaha486/M365Code | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>Imaha486/M365Code</h1>
+<div class="meta">
+<span>初掲載 2026-12-18（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/Imaha486/M365Code" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="imaha486__m365code" data-repo="Imaha486/M365Code" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Microsoft 365のMFA認証コードをスマホ不要でWindowsだけで取得できるツール</p>
+<h3>何ができるか</h3><ul><li>スマートフォンなしでMicrosoft 365の6桁TOTPコードをPC上で確認できる。</li><li>複数アカウントを一元管理し、名前や登録日順で並び替えできる。</li><li>コードをクリックするだけでコピーでき、30秒後に自動消去される。</li><li>画面上のQRコードとWebカメラの両方でシークレットをスキャンできる。</li><li>認証データはAES-256-GCM暗号化された単一ファイル（M365Code.dat）に保存される。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> テレワーク環境でスマートフォンを使わずにMFA認証を完結させたいというニーズが高まっており、特に会社のPCとスマホを分けて管理したい場面で注目されていると考えられる。日本語のREADMEも用意されており、日本のユーザーへの配慮が見られる。</p>
+<h3>どんな人に役立つか</h3><p>スマートフォンを手元に置かずにMicrosoft 365にサインインしたいWindowsユーザーに向いている。複数のM365アカウントを管理している人や、認証アプリをPCで完結させたい人に有用。</p>
+<h3>技術的なポイント</h3><ul><li>PBKDF2-HMAC-SHA256でキーを導出し、AES-256-GCMで認証データを暗号化して保存する。</li><li>Microsoft 365標準のTOTP設定（SHA-1・6桁・30秒）に準拠しており、サードパーティOATHトークンとして登録する。</li><li>Windows 10/11（64ビット）専用で、カメラ機能にはMedia Feature Packが必要な場合がある。</li></ul>
+<h3>試し方</h3>
+<ol><li>Microsoft Entraの管理者設定でサードパーティのソフトウェアOATHトークンを有効にしてもらう。</li><li>mysecurityinfo でMicrosoft Authenticatorを追加し、「他のAuthenticatorアプリ」を選択する。</li><li>M365CodeのQRコードスキャン機能でシークレットを読み取り、アカウントを登録する。</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-18.html#h-imaha486__m365code">2026-12-18 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
