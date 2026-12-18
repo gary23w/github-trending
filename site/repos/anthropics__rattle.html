@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anthropics/rattle | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>anthropics/rattle</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-19（Trendshift 1位）</span>
+<a class="gh" href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="anthropics__rattle" data-repo="anthropics/rattle" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Rust風の依存型言語で、実行ファイルのバイト列まで検証する</p>
+<h3>何ができるか</h3><ul><li>requires/ensures の契約で関数の仕様を書き、証明できた範囲だけ呼び出しを許す。</li><li>コンパイラはMIR（中間表現）から検証付きバックエンドでx86 Linux実行ファイルを生成する。</li><li>証明記述用の依存型理論・証明支援系 AnTT を同梱している。</li><li>x86プロセッサとLinuxプロセスの形式モデル（Lean/AnTT）を含み、Linuxの起動やGCC・Pythonの実行までモデル上で動かしている。</li><li>検証済みzlibや検証済みレイトレーサなどのデモがある。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> AnthropicがLLMにコードを書かせる時代に向けた形式検証の研究として公開したため注目されている。READMEでは、一般化リーマン予想のLean証明をAnTTに変換して検査した例や、検証済みzlibがlibdeflateの約1.5倍速いと述べている。</p>
+<h3>どんな人に役立つか</h3><p>形式検証、型理論、コンパイラ、証明支援系（Lean/Coqのようなもの）に興味がある人。研究プレビューで保守・コントリビュート受付はなく、セキュリティ監査もされていない。</p>
+<h3>技術的なポイント</h3><ul><li>依存型：型に値の条件（例: index &lt; 長さ）を含め、コンパイル時に証明させる仕組み。</li><li>フロントエンドからMIRまでは信頼、MIR以降は各バックエンドが意味保存を証明する構成。</li><li>コンパイラ自身がAnTTからブートストラップされている。</li><li>Lean上のx86モデルが実行可能で、実際のカーネルが動く。</li></ul>
+<h3>試し方</h3>
+<ol><li>README の rattle/README.md「Building from source」でコンパイラをビルドする。</li><li>rattle/docs/GUIDE.md でRattleの書き方、antt/docs/primer.md でAnTTを学ぶ。</li><li>AIで使う場合は skills フォルダの2つのスキルを渡す。</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-19.html#d-anthropics__rattle">2026-12-19</a>
+<span class="src trendshift">Trendshift 1位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

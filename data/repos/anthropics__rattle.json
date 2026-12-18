@@ -1,0 +1,29 @@
+{
+  "repo": "anthropics/rattle",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "Rust風の依存型言語で、実行ファイルのバイト列まで検証する",
+  "features": [
+    "requires/ensures の契約で関数の仕様を書き、証明できた範囲だけ呼び出しを許す。",
+    "コンパイラはMIR（中間表現）から検証付きバックエンドでx86 Linux実行ファイルを生成する。",
+    "証明記述用の依存型理論・証明支援系 AnTT を同梱している。",
+    "x86プロセッサとLinuxプロセスの形式モデル（Lean/AnTT）を含み、Linuxの起動やGCC・Pythonの実行までモデル上で動かしている。",
+    "検証済みzlibや検証済みレイトレーサなどのデモがある。"
+  ],
+  "why": "推測: AnthropicがLLMにコードを書かせる時代に向けた形式検証の研究として公開したため注目されている。READMEでは、一般化リーマン予想のLean証明をAnTTに変換して検査した例や、検証済みzlibがlibdeflateの約1.5倍速いと述べている。",
+  "whoFor": "形式検証、型理論、コンパイラ、証明支援系（Lean/Coqのようなもの）に興味がある人。研究プレビューで保守・コントリビュート受付はなく、セキュリティ監査もされていない。",
+  "tech": [
+    "依存型：型に値の条件（例: index < 長さ）を含め、コンパイル時に証明させる仕組み。",
+    "フロントエンドからMIRまでは信頼、MIR以降は各バックエンドが意味保存を証明する構成。",
+    "コンパイラ自身がAnTTからブートストラップされている。",
+    "Lean上のx86モデルが実行可能で、実際のカーネルが動く。"
+  ],
+  "tryIt": {
+    "steps": [
+      "README の rattle/README.md「Building from source」でコンパイラをビルドする。",
+      "rattle/docs/GUIDE.md でRattleの書き方、antt/docs/primer.md でAnTTを学ぶ。",
+      "AIで使う場合は skills フォルダの2つのスキルを渡す。"
+    ],
+    "commands": []
+  }
+}

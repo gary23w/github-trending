@@ -1,0 +1,31 @@
+{
+  "repo": "51bodila/101-percent-of-astra-6.3",
+  "language": "PowerShell",
+  "readme": true,
+  "oneLiner": "Codex向けの16スキルとAGENTS.md規則をまとめて入れる設定集",
+  "features": [
+    "Codex用のAgent Skillsを16個、~/.agents/skills/ にコピーする。",
+    "AGENTS.md に10個の短いルールのブロックを追加する。",
+    "codex -p astra で使うプロファイルを用意する（config.toml は変更しない）。",
+    "各ルールの出典を SOURCES.md にまとめている。",
+    "インストーラは2回実行しても変化せず、アンインストーラで戻せる。"
+  ],
+  "why": "推測: 新モデルGPT-6.3 Astraの公式推奨設定を一括導入できるとうたっている点が注目されたと考えられる。ただし内容は非公式の個人リポジトリである。",
+  "whoFor": "OpenAI Codexを使っていて、プロンプトや設定をまとめて整えたい人。スクリプトを実行するので、実行前に install.sh / install.ps1 の中身を読むべきである。",
+  "tech": [
+    "Agent Skillsの形式でタスク別手順を必要時だけ読み込ませる。",
+    "AGENTS.mdの区切りコメント間にブロックを書き込み、既存の記述を残す。",
+    "GitHub ActionsでUbuntu/Windowsをテストしている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンし、install.sh（Windowsはinstall.ps1）の中身を読む。",
+      "問題なければ実行し、何が変更されたか確認する。"
+    ],
+    "commands": [
+      "git clone https://github.com/51bodila/101-percent-of-astra-6.3",
+      "cd 101-percent-of-astra-6.3",
+      "bash install.sh"
+    ]
+  }
+}

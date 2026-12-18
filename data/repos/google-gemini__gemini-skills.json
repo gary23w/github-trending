@@ -1,0 +1,25 @@
+{
+  "repo": "google-gemini/gemini-skills",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "Gemini APIのコード生成精度を上げるAgent Skills集",
+  "features": [
+    "gemini-api-dev: テキスト生成、ストリーミング、関数呼び出し、構造化出力、画像生成などを扱う。",
+    "gemini-api-cli: シェルからGemini APIを呼ぶ方法。",
+    "gemini-embeddings-rag: 埋め込みとFile SearchでRAGを作る。",
+    "gemini-live-api-dev: 音声・動画のリアルタイムアプリ。",
+    "動画生成向けのスキルもある。"
+  ],
+  "why": "LLMは学習時点で知識が固定されるという問題を、スキルで補うという目的を述べている。READMEによれば、このスキルでGemini 3 Flashは87%、3.1 Proは96%の正答率になったとしている。",
+  "whoFor": "Gemini APIで開発し、エージェントに最新のSDK仕様を守らせたい人。",
+  "tech": [
+    "Agent Skills形式で、必要な文脈だけをエージェントに渡す。",
+    "vertex-ai-api-devスキルは別リポジトリへ移動したとされる。"
+  ],
+  "tryIt": {
+    "steps": [
+      "READMEの指示に従い、使うエージェントにスキルを導入する。"
+    ],
+    "commands": []
+  }
+}

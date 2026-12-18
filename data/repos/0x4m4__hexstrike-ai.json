@@ -1,0 +1,35 @@
+{
+  "repo": "0x4m4/hexstrike-ai",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "AIエージェントに150以上のセキュリティツールを実行させるMCPサーバ",
+  "features": [
+    "Claude、GPT、CopilotなどからMCP経由で接続し、ペンテストを自動実行させる。",
+    "ネットワーク、Web、クラウド、バイナリ、CTF、OSINTの各種ツールを呼び出せる。",
+    "12以上の自律エージェント（バグバウンティ、CTF、CVE調査など）を備える。",
+    "結果をダッシュボードや脆弱性カードで表示する。"
+  ],
+  "why": "推測: LLMと攻撃的セキュリティツールを直結する構成が話題になっていると考えられる。",
+  "whoFor": "認可された環境でセキュリティ検証やCTFを行う人。攻撃的な機能を含むため、許可のない対象に使ってはならない。",
+  "tech": [
+    "FastMCPプロトコルでAIクライアントとつなぐ。",
+    "意思決定エンジンがツールとパラメータを選ぶ。",
+    "プロセス管理とキャッシュを備える。",
+    "READMEにはAPIリファレンスがあり、localhost:8888 でサーバが動く。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンして仮想環境を作る。",
+      "依存パッケージを入れ、サーバを起動する。",
+      "MCP対応クライアントに設定し、/health で確認する。"
+    ],
+    "commands": [
+      "git clone https://github.com/0x4m4/hexstrike-ai.git",
+      "cd hexstrike-ai",
+      "python3 -m venv hexstrike-env",
+      "source hexstrike-env/bin/activate",
+      "pip3 install -r requirements.txt",
+      "curl http://localhost:8888/health"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "repo": "DeadInternetStudios/unslop-godot",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "Godot 4のGDScriptとシーンの不具合を検出し、AIに修正を試させる",
+  "features": [
+    "74個のルールでGDScript、シーン、プロジェクト設定の問題をゲームを起動せずに検出する。",
+    "Godotのエラーを直接読み取り、ログを貼らなくてよい。",
+    "ゲームのコピー上でCodex・Claude Code・Cursorに修正を試させる。",
+    "fix --dry-run で修正内容を書き込まずに確認できる。",
+    "MCPサーバとしても登録できる。"
+  ],
+  "why": "推測: AIが書いたGodotコードの典型的な不具合（保存先、ポーズ時の処理、FPS依存の移動など）を実例付きで示している点が注目されたと考えられる。",
+  "whoFor": "Godotでゲーム開発をし、AIコーディングエージェントを使っている人。",
+  "tech": [
+    "Node.js 20以上で動き、追加パッケージのインストールは不要。",
+    "Claude Code/Cursor向けにはフックで編集を検査する。",
+    "Codex向けにはAGENTS.mdのブロックを作る。",
+    "Godot 4.8と27の安定版リリースでテストしているとREADMEにある。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Node.js 20+とGitを用意する。",
+      "project.godot のあるフォルダでコマンドを実行する。",
+      "Claude Codeなら --codex を --claude に替える。"
+    ],
+    "commands": [
+      "git clone --depth 1 https://github.com/DeadInternetStudios/unslop-godot.git ../unslop-godot",
+      "node ../unslop-godot/skills/unslop-godot/scripts/unslop.mjs init --copy --codex --workspace ."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "repo": "DEEIX-AI/Winc",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "Rustと自作UIツールキットCPUIで作った軽量・高速なデスクトップエディタ",
+  "features": [
+    "起動から最初のフレームまで95ms、100MBのファイルを開いてもメモリ35MBと説明している。",
+    "複数カーソル、分割ペイン、Vimモード、検索置換などを備える。",
+    "LSP、Git（差分・ブレーム・hunk単位のステージ）、統合ターミナル、SSHリモートを内蔵する。",
+    "Markdown・PDF・LaTeXなどのプレビューとプラグイン機構がある。"
+  ],
+  "why": "推測: 起動の速さと大きなファイルの扱い（3.9GBを154msで開く）という具体的な数値で、軽快さを訴えている点が注目されたと考えられる。数値はmacOSでの測定値とされている。",
+  "whoFor": "VS Codeなどが重いと感じる人や、Rust製GUIの実装に興味がある人。",
+  "tech": [
+    "Rust 2024とCPUIで実装され、macOS/Linux/Windowsに対応する。",
+    "ライセンスはGPL-3.0以降。",
+    "署名付きのアプリ内アップデートを提供する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "winc.si/downloads かGitHub Releasesから入手する。",
+      "macOSならHomebrew、WindowsならwingetかScoopでも入れられる。"
+    ],
+    "commands": [
+      "brew install --cask winc",
+      "winget install DEEIX-AI.Winc",
+      "scoop bucket add extras; scoop install extras/winc"
+    ]
+  }
+}

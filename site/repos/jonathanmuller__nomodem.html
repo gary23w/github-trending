@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jonathanmuller/NoModem | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>jonathanmuller/NoModem</h1>
+<div class="meta"><span>C</span>
+<span>初掲載 2026-12-19（Trendshift 2位）</span>
+<a class="gh" href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="jonathanmuller__nomodem" data-repo="jonathanmuller/NoModem" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">$5のESP32-S3のWi-Fi無線をLTE端末に変えるプロジェクト</p>
+<h3>何ができるか</h3><ul><li>ESP32-S3のWi-FiラジオをSDR（ソフトウェア無線）として使い、生のI/Qサンプルを受信・送信する。</li><li>LTEの信号処理とプロトコルを実装し、SoftSIMでモバイル網に接続して実IPとUDP/TCPソケットを使える。</li><li>受信専用のセルスキャナがあり、周辺の基地局（周波数・PCI・PLMNなど）を表に出せる。</li><li>ブラウザからのフラッシュ書き込みと、自己診断コマンド selftest を備える。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> モデムチップもSIMカードも無い数ドルのマイコンで実際のLTE通信ができるという意外性が注目されたと考えられる。READMEでは10MHz幅で動作、20MHzは実験的としている。</p>
+<h3>どんな人に役立つか</h3><p>無線通信、SDR、組み込み開発に興味がある人。接続は免許が必要な周波数での送信なので、READMEは実験室のみとしている。スキャナのみなら送信コードは無い。</p>
+<h3>技術的なポイント</h3><ul><li>esp-sdrを基にWi-Fi無線機から生のI/Qを取り出している。</li><li>srsRAN（オープンソースLTE実装）の一部を流用している。</li><li>onomondo-uiccでSoftSIMを実現し、SIMカード不要にしている。</li><li>ESP-IDFのネットワークインタフェースとして見える。</li></ul>
+<h3>試し方</h3>
+<ol><li>ESP32-S3を用意しUSBでつなぐ。</li><li>ブラウザ（Chrome/Edge）のフラッシュページから書き込むか、ビルドする。</li><li>selftest で動作確認してから scan 1 で帯域をスキャンする。</li></ol>
+<pre><code>cd apps/cell_scan
+idf.py set-target esp32s3
+idf.py build flash monitor
+lte&gt; selftest
+lte&gt; scan 1</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-19.html#d-jonathanmuller__nomodem">2026-12-19</a>
+<span class="src trendshift">Trendshift 2位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

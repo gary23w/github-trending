@@ -1,0 +1,34 @@
+{
+  "repo": "jonathanmuller/NoModem",
+  "language": "C",
+  "readme": true,
+  "oneLiner": "$5のESP32-S3のWi-Fi無線をLTE端末に変えるプロジェクト",
+  "features": [
+    "ESP32-S3のWi-FiラジオをSDR（ソフトウェア無線）として使い、生のI/Qサンプルを受信・送信する。",
+    "LTEの信号処理とプロトコルを実装し、SoftSIMでモバイル網に接続して実IPとUDP/TCPソケットを使える。",
+    "受信専用のセルスキャナがあり、周辺の基地局（周波数・PCI・PLMNなど）を表に出せる。",
+    "ブラウザからのフラッシュ書き込みと、自己診断コマンド selftest を備える。"
+  ],
+  "why": "推測: モデムチップもSIMカードも無い数ドルのマイコンで実際のLTE通信ができるという意外性が注目されたと考えられる。READMEでは10MHz幅で動作、20MHzは実験的としている。",
+  "whoFor": "無線通信、SDR、組み込み開発に興味がある人。接続は免許が必要な周波数での送信なので、READMEは実験室のみとしている。スキャナのみなら送信コードは無い。",
+  "tech": [
+    "esp-sdrを基にWi-Fi無線機から生のI/Qを取り出している。",
+    "srsRAN（オープンソースLTE実装）の一部を流用している。",
+    "onomondo-uiccでSoftSIMを実現し、SIMカード不要にしている。",
+    "ESP-IDFのネットワークインタフェースとして見える。"
+  ],
+  "tryIt": {
+    "steps": [
+      "ESP32-S3を用意しUSBでつなぐ。",
+      "ブラウザ（Chrome/Edge）のフラッシュページから書き込むか、ビルドする。",
+      "selftest で動作確認してから scan 1 で帯域をスキャンする。"
+    ],
+    "commands": [
+      "cd apps/cell_scan",
+      "idf.py set-target esp32s3",
+      "idf.py build flash monitor",
+      "lte> selftest",
+      "lte> scan 1"
+    ]
+  }
+}

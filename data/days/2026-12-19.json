@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-19",
+  "collectedAt": "2026-12-19T07:09:29+09:00",
+  "entries": [
+    {
+      "repo": "anthropics/rattle",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "jonathanmuller/NoModem",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "walidboulanouar/freefall",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "zlab-princeton-internal/writing-guide",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lymvista/DeskDive",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "51bodila/101-percent-of-astra-6.3",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "language": "PowerShell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/rune",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Rune: Native UI framework",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Minglink/dsh-infinite-gen-n",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "PopostAI/popost",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "DeadInternetStudios/unslop-godot",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Open Source Agentic Security Scanner",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mattpocock/skills",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "DEEIX-AI/Winc",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "google-research/harness2",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "openai/plugins",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "OpenAI Plugins",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "nanomena/miai-riichi-viewer",
+        "source": "hatena",
+        "desc": "Miai Riichi Mahjong Viewer",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 1
+      }
+    ]
+  }
+}
