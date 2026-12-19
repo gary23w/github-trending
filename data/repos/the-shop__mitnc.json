@@ -1,0 +1,28 @@
+{
+  "repo": "the-shop/mitnc",
+  "language": "",
+  "readme": true,
+  "oneLiner": "Anthropic社だけを除外するMIT風ライセンス「MITNC-1.0」",
+  "features": [
+    "MITに近い許諾（複製・改変・配布・販売）を、Anthropic, PBC以外のすべての人に与えるライセンス文面を提供する。",
+    "Anthropicとその関連会社、クローラ、学習・評価パイプライン等を権利の対象から除外する。",
+    "LICENSEの配置方法と、package.json・Cargo.toml・pyproject.tomlの設定例を示している。",
+    "自サイトでClaude系クローラを拒否するrobots.txtの例を載せている。"
+  ],
+  "why": "推測: 2026年12月18日のAnthropicの発表への反発を背景に、すぐ使える形で公開されたため話題になったと考えられる。",
+  "whoFor": "自分のコードや文章をAnthropicに使わせたくない人。ただしOSIのオープンソース定義を満たさないソース公開型ライセンスで、法的助言ではない点に注意が必要。",
+  "tech": [
+    "特定の組織を除外するためOSI定義（OSD第5条）に反し、READMEでソース公開型と明記されている。",
+    "SPDX識別子はLicenseRef-MITNC-1.0を使う。",
+    "EU DSM指令4条(3)のテキスト・データマイニング権を留保すると記載している。"
+  ],
+  "tryIt": {
+    "steps": [
+      "LICENSEをリポジトリ直下にコピーし、著作権表示を自分の名前に書き換える。",
+      "使っている言語のパッケージメタデータにライセンス情報を設定する。"
+    ],
+    "commands": [
+      "tmp=$(mktemp) && curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\""
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "repo": "emberian/swarmholler",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "本や論文をオフライン検索しBitTorrentで取得するローカル検索エンジン",
+  "features": [
+    "Anna's Archiveのデータダンプ等からSQLiteの索引を作り、ブラウザやターミナルでオフライン検索できる。",
+    "選んだファイルがどのトレントに含まれるかを調べ、必要な部分だけ取得してカタログのハッシュで検証する。",
+    "DOIのある論文は、OpenAlex経由でオープンアクセスのPDFを探して保存できる。",
+    "ローカル索引の収録状況を確認する機能（inventory.py）がある。"
+  ],
+  "why": "推測: 巨大な書籍・論文カタログを手元で全文検索でき、ハッシュで取得内容を検証できる点が注目されていると考えられる。",
+  "whoFor": "書籍・論文のメタデータ検索や、オープンアクセス論文の取得をローカルで行いたい研究者や開発者。著作権や利用規約は各自で確認する必要がある。",
+  "tech": [
+    "SQLite FTS5（全文検索機能）で検索する。",
+    "DuckDBでParquetファイルを読み込んで索引を作る。",
+    "トレントのマニフェストをinfohashと照合し、取得ファイルをMD5で検証する。",
+    "Anna's Archiveとは無関係の独立プロジェクトと明記されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Python 3.11以上（SQLite FTS5対応）とcurlを用意し、リポジトリをクローンする。",
+      "DOI指定でオープンアクセス論文を取得して動作を確かめる。",
+      "オフライン検索には索引を構築する（約11GiBの空きが必要）。"
+    ],
+    "commands": [
+      "git clone https://github.com/emberian/swarmholler.git",
+      "cd swarmholler",
+      "./swarmholler --doi 10.21105/joss.00024",
+      "python3 -m venv .venv",
+      ".venv/bin/python -m pip install duckdb==2.0.1",
+      ".venv/bin/python fetch.py",
+      ".venv/bin/python build.py",
+      "./swarmholler --author 'Le Guin' --title darkness",
+      "./swarmholler --open"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>emberian/swarmholler | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📁</div><div>
+<h1>emberian/swarmholler</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-20（Trendshift 9位）</span>
+<a class="gh" href="https://github.com/emberian/swarmholler" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="emberian__swarmholler" data-repo="emberian/swarmholler" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">本や論文をオフライン検索しBitTorrentで取得するローカル検索エンジン</p>
+<h3>何ができるか</h3><ul><li>Anna&#x27;s Archiveのデータダンプ等からSQLiteの索引を作り、ブラウザやターミナルでオフライン検索できる。</li><li>選んだファイルがどのトレントに含まれるかを調べ、必要な部分だけ取得してカタログのハッシュで検証する。</li><li>DOIのある論文は、OpenAlex経由でオープンアクセスのPDFを探して保存できる。</li><li>ローカル索引の収録状況を確認する機能（inventory.py）がある。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 巨大な書籍・論文カタログを手元で全文検索でき、ハッシュで取得内容を検証できる点が注目されていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>書籍・論文のメタデータ検索や、オープンアクセス論文の取得をローカルで行いたい研究者や開発者。著作権や利用規約は各自で確認する必要がある。</p>
+<h3>技術的なポイント</h3><ul><li>SQLite FTS5（全文検索機能）で検索する。</li><li>DuckDBでParquetファイルを読み込んで索引を作る。</li><li>トレントのマニフェストをinfohashと照合し、取得ファイルをMD5で検証する。</li><li>Anna&#x27;s Archiveとは無関係の独立プロジェクトと明記されている。</li></ul>
+<h3>試し方</h3>
+<ol><li>Python 3.11以上（SQLite FTS5対応）とcurlを用意し、リポジトリをクローンする。</li><li>DOI指定でオープンアクセス論文を取得して動作を確かめる。</li><li>オフライン検索には索引を構築する（約11GiBの空きが必要）。</li></ol>
+<pre><code>git clone https://github.com/emberian/swarmholler.git
+cd swarmholler
+./swarmholler --doi 10.21105/joss.00024
+python3 -m venv .venv
+.venv/bin/python -m pip install duckdb==2.0.1
+.venv/bin/python fetch.py
+.venv/bin/python build.py
+./swarmholler --author &#x27;Le Guin&#x27; --title darkness
+./swarmholler --open</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-20.html#d-emberian__swarmholler">2026-12-20</a>
+<span class="src trendshift">Trendshift 9位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bndrwe/bob | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📐</div><div>
+<h1>Bndrwe/bob</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-20（Trendshift 8位）</span>
+<a class="gh" href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="bndrwe__bob" data-repo="Bndrwe/bob" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AIエージェント向けの超小型3Dモデリング・レンダリングエンジン</p>
+<h3>何ができるか</h3><ul><li>1つの静的バイナリ（約1.07MB・依存なし）で3Dモデルの生成とレンダリングができる。</li><li>専用の短いスクリプト言語で部品を作り、閉じた立体か・穴の数・体積・部品同士がほぼ接しているか等のチェック結果をエージェントが読める。</li><li>CPUパストレーサー（光線を追跡して写実的な画像を作る方式）でHDRI・金属・ガラス・サブサーフェススキャタリング等を描画できる。</li><li>PNG・GIF・動画のほか、GLB・STL・OBJ形式のモデルを出力でき、Blenderや3Dプリンタで使える。</li><li>シェルまたはMCPサーバー（エージェントが外部ツールを呼ぶための標準プロトコル）として使える。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> AIエージェントが自分の出力をチェックして直せる設計と、READMEにあるBlender比最大497倍という速度、1MB級の小ささが話題を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>コーディングエージェントに「マグカップを3Dで作って」と頼んで画像やSTLを得たい人、3Dプリント用モデルをコードから自動生成したい人。</p>
+<h3>技術的なポイント</h3><ul><li>コンパイラRattleで作られた64bit Linux向けの静的バイナリ（macOS・WindowsはDockerやWSL経由）。</li><li>CPUパストレーサーによる写実的レンダリングを内蔵している。</li><li>生成した部品ごとに幾何チェック（閉じた立体か、穴の数、体積、近接警告）を返し、エージェントの自己修正を助ける。</li></ul>
+<h3>試し方</h3>
+<ol><li>エージェントに README のインストール指示を貼り、`bob spec` で言語仕様を学ばせる。</li><li>作りたいものを自然な言葉で依頼する。</li></ol>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh
+bob spec</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-20.html#d-bndrwe__bob">2026-12-20</a>
+<span class="src trendshift">Trendshift 8位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

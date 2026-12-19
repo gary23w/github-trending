@@ -1,0 +1,30 @@
+{
+  "repo": "fastrepl/anarlog",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "Granola代替のローカル優先・オープンソースAI議事録ノート",
+  "features": [
+    "会議にボットを参加させず、端末の音声を直接取得してメモを取る。",
+    "Apple SiliconではMac上でライブ文字起こし、Whisperではバッチ文字起こしができる。",
+    "ノートと文字起こしはローカルのSQLiteに保存し、Markdownで書き出せる。",
+    "自分のAPIキーやOllama等のOpenAI互換ローカルサーバーで要約やチャットができる。",
+    "macOS・Windows・Linuxに対応する（WindowsとLinuxはベータ）。"
+  ],
+  "why": "推測: ボット不要・ローカル保存・MITライセンスという、プライバシー重視の議事録アプリである点が注目されていると考えられる。",
+  "whoFor": "会議の内容を外部に送りたくない人、Granolaのような議事録ツールをオープンソースで使いたい人。",
+  "tech": [
+    "ネイティブUIをRust製GPUIで作っている。",
+    "データはローカルSQLiteに保存する。",
+    "オンデバイスの文字起こしにSoniqoやApple Speech、Whisperを使う。",
+    "クラウド同期は任意のProプラン機能で、既定ではローカルで動く。"
+  ],
+  "tryIt": {
+    "steps": [
+      "macOS 15以降ならHomebrewでインストールする。",
+      "WindowsやLinuxはダウンロードページから入手する。"
+    ],
+    "commands": [
+      "brew install --cask anarlog"
+    ]
+  }
+}

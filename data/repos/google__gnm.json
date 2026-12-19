@@ -1,0 +1,30 @@
+{
+  "repo": "google/GNM",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "高精度な3D人体パラメトリックモデルGNMのオープンエコシステム",
+  "features": [
+    "GNM Headは、顔・頭部の3D形状を個人差・表情・頭部姿勢で細かく制御できる統計モデル。",
+    "眼球・歯・舌といった内部構造も制御できる。",
+    "GNM Predictionは、普通のRGB画像や動画から3D頭部メッシュを推定・フィッティングする。",
+    "NumPy・JAX・PyTorch・TensorFlowに対応している。",
+    "Apache 2.0で商用にも使える。"
+  ],
+  "why": "推測: Googleが「最も正確で完全な3D人体モデル」を目指して公開し、2026年12月17日にGNM Predictionが追加されたことが注目されていると考えられる。",
+  "whoFor": "3D顔モデルやアバター、顔のトラッキング・再構成を研究・開発するコンピュータビジョンやグラフィックスの学生・研究者。",
+  "tech": [
+    "3DMM（3D Morphable Model、統計的な3D形状モデル）の考え方に基づく。",
+    "複数の数値計算バックエンドに対応している。",
+    "Python 3.12以上が必要で、Linux・macOS・WindowsのCIがある。",
+    "技術報告がarXivで公開されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Python 3.12以上の仮想環境を作る。",
+      "READMEのインストール手順に従う。"
+    ],
+    "commands": [
+      "mamba create -n gnm python=3.12"
+    ]
+  }
+}
