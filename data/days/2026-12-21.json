@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-21",
+  "collectedAt": "2026-12-21T07:09:27+09:00",
+  "entries": [
+    {
+      "repo": "the-shop/mitnc",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anthropics/rattle",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "jonathanmuller/NoModem",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "NVIDIA/NOCA",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "sai2fast/zword",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "google/GNM",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "khanhduytran0/3uFPSync",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "waychefprize/lossless-scaling",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Lossless Scaling 2026 automated deployment pipeline for seamless desktop software utility configuration and execution.",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "emberian/swarmholler",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "azakhary/humanoit",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "KrisWuli006/k-graph-saas",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "immich-app/immich",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Open Source Agentic Security Scanner",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "weekly": {
+    "label": "Star History 週間（Dec 13, 2026 – Dec 19, 2026）",
+    "entries": [
+      {
+        "repo": "stablyai/orca",
+        "source": "starhistory",
+        "sourceRank": 1,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+19,422（週）"
+      },
+      {
+        "repo": "rokartur/rscode",
+        "source": "starhistory",
+        "sourceRank": 2,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+11,961（週）"
+      },
+      {
+        "repo": "ray-lea/argus",
+        "source": "starhistory",
+        "sourceRank": 3,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+11,407（週）"
+      },
+      {
+        "repo": "twobirdsfly/hentai-park",
+        "source": "starhistory",
+        "sourceRank": 4,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+10,378（週）"
+      },
+      {
+        "repo": "heygen-com/hyperframes",
+        "source": "starhistory",
+        "sourceRank": 5,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+10,293（週）"
+      },
+      {
+        "repo": "bittersecurity/decepticon",
+        "source": "starhistory",
+        "sourceRank": 6,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+9,400（週）"
+      },
+      {
+        "repo": "koimsurai/arke",
+        "source": "starhistory",
+        "sourceRank": 7,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+8,766（週）"
+      },
+      {
+        "repo": "gelenmedya/rustyfiles",
+        "source": "starhistory",
+        "sourceRank": 8,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+8,240（週）"
+      },
+      {
+        "repo": "pingdotgg/t3code",
+        "source": "starhistory",
+        "sourceRank": 9,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,802（週）"
+      },
+      {
+        "repo": "morluto/rea",
+        "source": "starhistory",
+        "sourceRank": 10,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,786（週）"
+      },
+      {
+        "repo": "mattpocock/skills",
+        "source": "starhistory",
+        "sourceRank": 11,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,708（週）"
+      },
+      {
+        "repo": "baarai/artex",
+        "source": "starhistory",
+        "sourceRank": 12,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,592（週）"
+      },
+      {
+        "repo": "tiann/idroid",
+        "source": "starhistory",
+        "sourceRank": 13,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+6,740（週）"
+      },
+      {
+        "repo": "dietrichgebert/ponytail",
+        "source": "starhistory",
+        "sourceRank": 14,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+6,083（週）"
+      },
+      {
+        "repo": "mksglu/context-mode",
+        "source": "starhistory",
+        "sourceRank": 15,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,913（週）"
+      },
+      {
+        "repo": "niko1221/strata",
+        "source": "starhistory",
+        "sourceRank": 16,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,773（週）"
+      },
+      {
+        "repo": "magnitudedev/magnitude",
+        "source": "starhistory",
+        "sourceRank": 17,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,564（週）"
+      },
+      {
+        "repo": "shanraisshan/claude-code-best-practice",
+        "source": "starhistory",
+        "sourceRank": 18,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,376（週）"
+      },
+      {
+        "repo": "obra/superpowers",
+        "source": "starhistory",
+        "sourceRank": 19,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,326（週）"
+      },
+      {
+        "repo": "debpalash/voicestudio",
+        "source": "starhistory",
+        "sourceRank": 20,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+4,186（週）"
+      }
+    ]
+  },
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "githubnext/pdd-kit",
+        "source": "hatena",
+        "desc": "PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 15,
+        "sourceRank": 1
+      },
+      {
+        "repo": "Tavotto/Tavotto",
+        "source": "hatena",
+        "desc": "AI drew your research figure. Tavotto makes it publication-ready: edit matplotlib and AI-generated figures on a canvas, lay out multi-panel pages in mm, check journal rules before export. Scripts stay untouched.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 11,
+        "sourceRank": 2
+      },
+      {
+        "repo": "marcoarment/flame",
+        "source": "hatena",
+        "desc": "Forecast's modifications to the LAME MP3 encoder",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 4,
+        "sourceRank": 3
+      },
+      {
+        "repo": "jordond/dfdu",
+        "source": "hatena",
+        "desc": "A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 4
+      },
+      {
+        "repo": "web-casa/divemakeup",
+        "source": "hatena",
+        "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 5
+      },
+      {
+        "repo": "FutureX-jp/minutes-local",
+        "source": "hatena",
+        "desc": "Teams会議ローカル議事録ツール - 配布と更新情報（本体のソースは含みません）",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "repo": "khanhduytran0/3uFPSync",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "3uToolsの同期機能を使い、配信停止アプリを恒久署名するPythonスクリプト",
+  "features": [
+    "3uToolsのFairPlay資格情報をiOS端末へ書き込むスクリプト(run.py)を提供する。",
+    "3uToolsの端末登録・AirFair同期サービスを再利用して、配信停止されたアプリ(例: LocalDevVPN)の恒久署名(permasign)を狙う。",
+    "FairPlay資格情報(c1f2)で再パーソナライズしたIPAのテスト用ファイルを同梱している。",
+    "UDIDを省略するとUSB接続中の最初の端末を対象にする。"
+  ],
+  "why": "推測: iOSアプリの署名・DRM回避の研究として、Appleの正規ルート外でアプリを使い続ける手段に関心が集まっているため。",
+  "whoFor": "iOSのFairPlay(Appleのコピー保護)やアプリ署名の仕組みを逆解析的に学びたい人向け。利用規約や法的リスクがあり、自己責任での扱いが必要。",
+  "tech": [
+    "3uTools内のlibidm(C++ライブラリ)のシンボルを調べ、認証・同期の流れを再利用している。",
+    "IPA内のSINF(署名情報)の資格情報を差し替え、端末のFairPlay keybagの選択子と一致させる。",
+    "Python 3.10以上で動作し、依存はrequirements.txtで管理する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Python 3.10以上を用意する。",
+      "仮想環境を作って依存関係を入れる。",
+      "端末をUSB接続して run.py を実行する。"
+    ],
+    "commands": [
+      "python3 -m venv .venv",
+      "source .venv/bin/activate",
+      "python -m pip install -r requirements.txt",
+      "python run.py [UDID]"
+    ]
+  }
+}

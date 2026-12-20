@@ -1,0 +1,25 @@
+{
+  "repo": "web-casa/divemakeup",
+  "language": "Go",
+  "readme": true,
+  "oneLiner": "Go製のSkydive代替をうたう、画面を見て教えるAIデスクトップ助手",
+  "features": [
+    "リアルタイム音声と画面注釈で操作を教えるデスクトップチューターとして動く。",
+    "macOS 14+、Windows、Linux(Wayland/X11)に対応する。",
+    "既定は読み取り専用モードで、AIの操作を制御できる。",
+    "自分のAPIキー(Qwen、Gemini Live、OpenAI、Ollama)を使える。"
+  ],
+  "why": "推測: 約30MBの軽量なGo製で、特定製品の代替という分かりやすい位置づけが注目されたため。",
+  "whoFor": "画面共有型のAI助手を自前で使いたい人。",
+  "tech": [
+    "100% Goで、CGO=0とされる。",
+    "ライセンスはApache-2.0。",
+    "READMEには公式サイトの偽サイト注意が明記されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "公式Releasesからインストーラを取得して起動する。"
+    ],
+    "commands": []
+  }
+}

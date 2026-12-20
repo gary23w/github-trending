@@ -1,0 +1,27 @@
+{
+  "repo": "KrisWuli006/k-graph-saas",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "文書から知識グラフを自動構築するマルチテナントSaaS",
+  "features": [
+    "PDF・Word・PPT・Markdown・Webページを自動で解析・分割し、ベクトル索引(Milvus)にする。",
+    "LLMで文書から実体と関係を抽出し、グラフDBのNeo4jに保存して可視化する。",
+    "ベクトル検索で入口ノードを見つけ、グラフをたどって文脈を集めて回答する。",
+    "ユーザー・部署・共有範囲の3段階で権限を分け、テナントごとに知識ベースを隔離する。",
+    "Dockerでセルフホストできる。"
+  ],
+  "why": "推測: 単なるRAG(検索拡張生成)より関係を追える点と、原文まで証拠をたどれる点が評価されている。",
+  "whoFor": "社内文書をつなげて「誰がどのシステムの担当か」のような関係質問に答えたいチームや、グラフRAGを学びたい学生。",
+  "tech": [
+    "グラフDB Neo4jとベクトルDB Milvusを併用するハイブリッド検索を採用している。",
+    "上流のオープンソース xerrors/Yuxi(MIT)をベースに拡張している。",
+    "バックエンドはPython 3.12/3.13、フロントはVue 3、Docker Composeで構成する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "READMEの「証拠チェーン」例(examples/evidence-walk)を読む(APIキー不要)。",
+      "Docker Composeで起動する(詳細はREADME参照)。"
+    ],
+    "commands": []
+  }
+}

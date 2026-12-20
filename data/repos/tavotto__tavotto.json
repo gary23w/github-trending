@@ -1,0 +1,27 @@
+{
+  "repo": "Tavotto/Tavotto",
+  "language": "",
+  "readme": true,
+  "oneLiner": "AI作成の研究図をキャンバス上で論文品質に仕上げるツール",
+  "features": [
+    "matplotlibや(実験的に)ggplot2の図、AI生成の図を開いてタイトルや凡例を編集できる。",
+    "データファイルから図を描ける。",
+    "複数パネルのページをmm単位でレイアウトできる。",
+    "出力前にジャーナルの規定を確認できる。"
+  ],
+  "why": "推測: AIが描く図を投稿用に整える作業の需要に応え、MCP対応や多言語READMEで広がったため。",
+  "whoFor": "論文やレポートの図を整えたい研究者・学生。",
+  "tech": [
+    "Pythonパッケージ(PyPI: tavotto)としても配布され、デスクトップアプリ版もある。",
+    "MCPサーバー(io.github.Tavotto/tavotto)として登録されている。",
+    "ライセンスはAGPL-3.0-only。"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubのReleasesからデスクトップ版を入手するか、PyPIで導入する。"
+    ],
+    "commands": [
+      "pip install tavotto"
+    ]
+  }
+}
